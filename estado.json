@@ -1,0 +1,3100 @@
+{
+ "publicaciones": [
+  {
+   "slot": "2026-12-12#019",
+   "fecha": "2026-12-12T18:01:35.294771+00:00",
+   "seccion": "deportes",
+   "titular": "Hugo González hace historia: primer español campeón de la Copa NBA",
+   "noticia_id": "937a0c0790fca136",
+   "url_fuente": "https://elpais.com/deportes/baloncesto/2026-12-12/asi-ha-hecho-historia-hugo-gonzalez-con-los-boston-celtics-es-el-primer-espanol-en-ganar-la-copa-nba.html",
+   "medios": [
+    "EL PAÍS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El escolta madrileño de los Celtics, de 20 años, no jugó en la final, pero Boston derrotó a los Spurs por 84-94.",
+   "hora": "19:01",
+   "media_id": "18033133232877502",
+   "enlace": "https://www.instagram.com/p/Dg25wAqFkDQ/",
+   "threads_id": "17925763422239957"
+  },
+  {
+   "slot": "2026-12-12#020",
+   "fecha": "2026-12-12T19:02:20.144652+00:00",
+   "seccion": "actualidad",
+   "titular": "Pasqual Maragall, en estado grave a los 85 años",
+   "noticia_id": "563a5ea20751dd9c",
+   "url_fuente": "https://www.elmundo.es/cataluna/2026/12/12/6b1d48b8fdddff224f8b45a7.html",
+   "medios": [
+    "El Mundo",
+    "El País",
+    "ABC",
+    "elDiario.es",
+    "La Vanguardia"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El expresident y exalcalde de Barcelona, enfermo de alzhéimer desde 2007, está en casa acompañado de su familia, según un comunicado.",
+   "hora": "20:01",
+   "media_id": "18124413859760130",
+   "enlace": "https://www.instagram.com/p/Dg3AuLJo1gg/",
+   "threads_id": "18157937032537697"
+  },
+  {
+   "slot": "2026-12-12#021",
+   "fecha": "2026-12-12T20:02:12.258009+00:00",
+   "seccion": "actualidad",
+   "titular": "La JEC rechaza los recursos de Vox sobre el voto exterior y ordena proclamar diputados",
+   "noticia_id": "1edb882f07b9f2d8",
+   "url_fuente": "https://www.20minutos.es/nacional/junta-electoral-central-rechaza-los-recursos-vox-contra-escrutinio-voto-exterior-35-provincias_7072629_0.html",
+   "medios": [
+    "20minutos",
+    "La Razón",
+    "Infobae",
+    "elDiario.es",
+    "Última Hora"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El organismo desestima o inadmite 35 reclamaciones de Vox sobre el voto CERA de las elecciones del 29 de noviembre.",
+   "hora": "21:01",
+   "media_id": "18084185429399160",
+   "enlace": "https://www.instagram.com/p/Dg3Hjnemyv4/",
+   "threads_id": "18018055364761491"
+  },
+  {
+   "slot": "2026-12-12#022",
+   "fecha": "2026-12-12T21:01:45.143271+00:00",
+   "seccion": "actualidad",
+   "titular": "Abascal promete en Roma un \"cambio profundo pero tranquilo\" en España",
+   "noticia_id": "9d377d5d77886976",
+   "url_fuente": "https://elpais.com/espana/2026-12-12/abascal-reivindica-junto-a-meloni-una-alianza-ultra-global-esta-roma-madrid-y-paris-si-los-franceses-lo-deciden-en-primavera.html",
+   "medios": [
+    "El País",
+    "20minutos",
+    "El Mundo",
+    "elDiario.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El líder de Vox intervino en Atreju, la fiesta del partido de Meloni, en su primer viaje al extranjero tras las elecciones del 29N.",
+   "hora": "22:01",
+   "media_id": "18404612983206289",
+   "enlace": "https://www.instagram.com/p/Dg3OXTTlAsB/",
+   "threads_id": "17873228064658601"
+  },
+  {
+   "slot": "2026-12-12#023",
+   "fecha": "2026-12-12T22:01:35.204867+00:00",
+   "seccion": "politica",
+   "titular": "Feijóo promete un Gobierno de \"centroderecha reformista\" en las próximas semanas",
+   "noticia_id": "3bb12e25a7b6aa97",
+   "url_fuente": "https://www.20minutos.es/nacional/feijoo-revela-formara-gobierno-centroderecha-reformista-defendera-politica-europea-refuerzo-fronterizo_7072700_0.html",
+   "medios": [
+    "20minutos",
+    "OkDiario",
+    "El Mundo",
+    "Diario en Positivo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El líder del PP lo ha dicho en un vídeo ante el Consejo Nacional de Forza Italia, partido socio de Meloni.",
+   "hora": "23:01",
+   "media_id": "18135950092704984",
+   "enlace": "https://www.instagram.com/p/Dg3VOKYll0v/",
+   "threads_id": "18131332750807698"
+  },
+  {
+   "slot": "2026-12-13#000",
+   "fecha": "2026-12-12T23:01:51.012358+00:00",
+   "seccion": "internacional",
+   "titular": "El Senado de EEUU evita el cierre del Gobierno hasta marzo",
+   "noticia_id": "6e0846355d9df3bb",
+   "url_fuente": "https://www.elmundo.es/internacional/2026/12/12/6b1ce9dfe9cf4a90118b4597.html",
+   "medios": [
+    "El Mundo",
+    "El Horizonte",
+    "El Periódico"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El Senado aprobó por 82 votos a 14 una financiación provisional que mantiene abiertas las agencias federales hasta el 19 de marzo.",
+   "hora": "00:01",
+   "media_id": "17893020606479374",
+   "enlace": "https://www.instagram.com/p/Dg3cG5flP1r/",
+   "threads_id": "18134860747841124"
+  },
+  {
+   "slot": "2026-12-13#001",
+   "fecha": "2026-12-13T00:01:43.120772+00:00",
+   "seccion": "cultura",
+   "titular": "Love of Lesbian se despide en València con la gira El Último Verso",
+   "noticia_id": "2a0eb407ef24b008",
+   "url_fuente": "https://www.lavanguardia.com/local/valencia/20261212/11706760/fans-john-boy-dicen-adios-love-of-lesbian-valencia-hizo-milagro.html",
+   "medios": [
+    "Cultura (artículo original)"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La banda de Santi Balmes actuó en el Roig Arena y recordó la sala valenciana donde, hace 20 años, el público cantó por fin sus letras.",
+   "hora": "01:01",
+   "media_id": "18018928736974717",
+   "enlace": "https://www.instagram.com/p/Dg3i-RXjyXf/",
+   "threads_id": "18114448948917580"
+  },
+  {
+   "slot": "2026-12-13#002",
+   "fecha": "2026-12-13T01:01:37.642054+00:00",
+   "seccion": "deportes",
+   "titular": "El Barça golea 0-6 al Málaga y sigue líder con 11 puntos de ventaja",
+   "noticia_id": "3aba97bfa3ba0e33",
+   "url_fuente": "https://www.lavanguardia.com/deportes/futbol/20261212/11706944/barca-gala-no-perdona-golea-malaga-liga-rosaleda.html",
+   "medios": [
+    "Deportes en EL PAÍS",
+    "El Tiempo",
+    "Agencia Noticias Argentinas"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Dobletes de Fermín y Gabriel Jesus, un penalti de Raphinha y un gol de Adeyemi en La Rosaleda, en la jornada 16.",
+   "hora": "02:01",
+   "media_id": "17910133338348300",
+   "enlace": "https://www.instagram.com/p/Dg3p0mFiV37/",
+   "threads_id": "17980179999169744"
+  },
+  {
+   "slot": "2026-12-13#003",
+   "fecha": "2026-12-13T02:01:51.553940+00:00",
+   "seccion": "gastronomia",
+   "titular": "El secreto del buen asado argentino, según el dueño de Don Julio",
+   "noticia_id": "04d144343f38d4c2",
+   "url_fuente": "https://www.directoalpaladar.com/curso-de-cocina/truco-definitivo-para-clavar-asado-argentino-dueno-unica-parrilla-argentina-estrella-michelin-secreto-esta-fuego",
+   "medios": [
+    "Directo al Paladar"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Pablo Rivero, de la parrilla con estrella Michelin, apunta al fuego y al carbón como claves, y recuerda que las piezas grandes pueden pedir hasta cuatro horas.",
+   "hora": "03:01",
+   "media_id": "17901460773613663",
+   "enlace": "https://www.instagram.com/p/Dg3wtrCEbza/",
+   "threads_id": "18142869025618260"
+  },
+  {
+   "slot": "2026-12-13#004",
+   "fecha": "2026-12-13T03:01:53.978784+00:00",
+   "seccion": "actualidad",
+   "titular": "Hallan la avioneta caída en Oia con los tres ocupantes dentro",
+   "noticia_id": "eeefb26eb5da8fd0",
+   "url_fuente": "https://www.20minutos.es/galicia/pontevedra/localizan-los-cuerpos-los-tres-tripulantes-avioneta-que-cayo-mar-oia-su-interior_7072674_0.html",
+   "medios": [
+    "20minutos.es",
+    "Europa Press"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La aeronave estaba a 70 metros de profundidad. La extracción de los restos y los cuerpos está prevista para este domingo.",
+   "hora": "04:01",
+   "media_id": "18098578712188108",
+   "enlace": "https://www.instagram.com/p/Dg33lihH7AO/",
+   "threads_id": "18652545883013535"
+  },
+  {
+   "slot": "2026-12-13#005",
+   "fecha": "2026-12-13T04:01:36.844691+00:00",
+   "seccion": "actualidad",
+   "titular": "Trump no descarta que \"algo sucederá\" con Cuba \"en un futuro no muy lejano\"",
+   "noticia_id": "124ef49eb9b953b2",
+   "url_fuente": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+   "medios": [
+    "EL PAÍS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El presidente de EEUU dice que no piensa aún en una acción militar, pero asegura que Cuba \"está en graves problemas\".",
+   "hora": "05:01",
+   "media_id": "18122819875812401",
+   "enlace": "https://www.instagram.com/p/Dg3-bJuEQ0F/",
+   "threads_id": "17978400750190540"
+  },
+  {
+   "slot": "2026-12-13#006",
+   "fecha": "2026-12-13T05:01:37.395188+00:00",
+   "seccion": "politica",
+   "titular": "El Tribunal de Cuentas cuestiona la reserva de 6 millones del PSOE para excedencias",
+   "noticia_id": "76188c1a840ecf6d",
+   "url_fuente": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html",
+   "medios": [
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La partida serviría para readmitir o indemnizar a empleados del partido que dejen cargos públicos, según informa El Mundo.",
+   "hora": "06:01",
+   "media_id": "18120731129025074",
+   "enlace": "https://www.instagram.com/p/Dg4FSHeDT0D/",
+   "threads_id": "18127216103288625"
+  },
+  {
+   "slot": "2026-12-13#007",
+   "fecha": "2026-12-13T06:01:38.750443+00:00",
+   "seccion": "economia",
+   "titular": "Bruselas abre la puerta a las grandes fusiones para crear campeones europeos",
+   "noticia_id": "5e1fac9947b0190d",
+   "url_fuente": "https://www.lavanguardia.com/economia/20261213/11706240/campeones-europeos-pista-despegue.html",
+   "medios": [
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Comisión Europea cambia sus guías de competencia y valorará también innovación e inversión. Se aplicarán desde el 1 de enero.",
+   "hora": "07:01",
+   "media_id": "17981315003936301",
+   "enlace": "https://www.instagram.com/p/Dg4MJzXEb1l/",
+   "threads_id": "17998749726116646"
+  },
+  {
+   "slot": "2026-12-13#008",
+   "fecha": "2026-12-13T07:02:21.468456+00:00",
+   "seccion": "actualidad",
+   "titular": "Muere Al Leong, el villano de 'La jungla de cristal', a los 74 años",
+   "noticia_id": "5781f2651805bbae",
+   "url_fuente": "https://www.lavanguardia.com/cultura/20261213/11707230/muere-leong-artista-marcial-celebre-villano-jungla-cristal-arma-letal.html",
+   "medios": [
+    "The Hollywood Reporter",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El artista marcial y actor, apodado el \"hombre más asesinado de Hollywood\", falleció el 10 de diciembre en California.",
+   "hora": "08:01",
+   "media_id": "17877597306601780",
+   "enlace": "https://www.instagram.com/p/Dg4TGlEm_2_/",
+   "threads_id": "18063053996802678"
+  },
+  {
+   "slot": "2026-12-13#009",
+   "fecha": "2026-12-13T08:01:42.035266+00:00",
+   "seccion": "actualidad",
+   "titular": "La pugna de la derecha europea llega a la negociación de PP y Vox",
+   "noticia_id": "d91bd2ac53cf2135",
+   "url_fuente": "https://www.20minutos.es/nacional/pugna-entre-derecha-europea-irrumpe-las-negociaciones-pp-vox-para-formar-gobierno_7071944_0.html",
+   "medios": [
+    "20minutos.es",
+    "elDiario.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Vox critica el pacto del PPE con socialdemócratas y liberales, pero ambos partidos dicen que las conversaciones avanzan bien.",
+   "hora": "09:01",
+   "media_id": "17995422813118383",
+   "enlace": "https://www.instagram.com/p/Dg4Z31PmyaN/",
+   "threads_id": "18063976634581933"
+  },
+  {
+   "slot": "2026-12-13#010",
+   "fecha": "2026-12-13T09:02:20.432714+00:00",
+   "seccion": "actualidad",
+   "titular": "Dos muertos y tres en estado crítico tras un festival de música en Sídney",
+   "noticia_id": "0d2eaa36a2cc6ec5",
+   "url_fuente": "https://www.20minutos.es/internacional/dos-jovenes-muertos-tres-estado-critico-tras-asistir-un-festival-musica-sidney_7072722_0.html",
+   "medios": [
+    "20minutos.es",
+    "El Mundo",
+    "ABC (Australia)"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Policía de Nueva Gales del Sur investiga qué consumieron los jóvenes, de entre 18 y 27 años, y halló diversas drogas en el recinto.",
+   "hora": "10:01",
+   "media_id": "18108181340530222",
+   "enlace": "https://www.instagram.com/p/Dg4g1Mgm7hr/",
+   "threads_id": "18001166772024448"
+  },
+  {
+   "slot": "2026-12-13#011",
+   "fecha": "2026-12-13T10:01:47.261896+00:00",
+   "seccion": "sociedad",
+   "titular": "Cuatro detenidos en Colombia por enviar cocaína oculta en imanes a Europa",
+   "noticia_id": "8fd795dc77301437",
+   "url_fuente": "https://www.lavanguardia.com/vida/20261212/11706949/detienen-cuatro-miembros-red-enviaba-cocaina-camuflada-imanes-colombia-europa.html",
+   "medios": [
+    "Fiscalía General de Colombia (comunicado)"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Fiscalía colombiana habla de más de tres toneladas incautadas en Colombia y Europa desde 2023.",
+   "hora": "11:01",
+   "media_id": "17985955397912499",
+   "enlace": "https://www.instagram.com/p/Dg4noeQlb-I/",
+   "threads_id": "18118572731271974"
+  },
+  {
+   "slot": "2026-12-13#012",
+   "fecha": "2026-12-13T11:01:40.190641+00:00",
+   "seccion": "actualidad",
+   "titular": "La Policía apunta a una facción del poder marroquí tras la crisis de Ceuta",
+   "noticia_id": "13e2821631142c3b",
+   "url_fuente": "https://www.20minutos.es/nacional/policia-cree-que-crisis-ceuta-pudo-ser-una-jugada-parte-gobierno-marroqui-pugna-por-sucesion-mohamed-vi_7071893_0.html",
+   "medios": [
+    "20minutos.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Un informe policial para la Audiencia Nacional plantea que la entrada masiva de julio se enmarca en la pugna por la sucesión de Mohamed VI.",
+   "hora": "12:01",
+   "media_id": "17898792591616454",
+   "enlace": "https://www.instagram.com/p/Dg4uetMFn9R/",
+   "threads_id": "18421959592086939"
+  },
+  {
+   "slot": "2026-12-13#013",
+   "fecha": "2026-12-13T12:01:35.188145+00:00",
+   "seccion": "tecnologia",
+   "titular": "Desde el 28 de diciembre, las empresas no podrán tenerte más de tres minutos al teléfono",
+   "noticia_id": "9c4ec809ad3b93cb",
+   "url_fuente": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena",
+   "medios": [
+    "Xataka"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Termina el periodo de adaptación de la Ley 10/2025: el 95% de las llamadas deberá atenderse, de media, en menos de tres minutos.",
+   "hora": "13:01",
+   "media_id": "18033676856858616",
+   "enlace": "https://www.instagram.com/p/Dg41WM0Fmel/",
+   "threads_id": "18104253866089142"
+  },
+  {
+   "slot": "2026-12-13#014",
+   "fecha": "2026-12-13T13:02:15.243666+00:00",
+   "seccion": "actualidad",
+   "titular": "Israel anuncia que su embajadora volverá a Madrid y reabrirá en Irlanda",
+   "noticia_id": "da07da298c27f564",
+   "url_fuente": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+   "medios": [
+    "El País",
+    "El Mundo",
+    "20minutos",
+    "elDiario.es",
+    "Última Hora"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El nuevo ministro de Exteriores, Yair Lapid, dice que \"la política del boicot termina hoy\", según recogen varios medios.",
+   "hora": "14:01",
+   "media_id": "18187749397430108",
+   "enlace": "https://www.instagram.com/p/Dg48SpWm3pv/",
+   "threads_id": "17979902442168824"
+  },
+  {
+   "slot": "2026-12-13#015",
+   "fecha": "2026-12-13T14:02:15.559065+00:00",
+   "seccion": "actualidad",
+   "titular": "Feijóo pedirá a Sánchez un equipo negociador para el traspaso de poderes",
+   "noticia_id": "8be9866df53eec49",
+   "url_fuente": "https://www.20minutos.es/nacional/feijoo-le-pedira-sanchez-su-reunion-este-lunes-nombrar-un-equipo-negociador-para-traspaso-poderes_7072776_0.html",
+   "medios": [
+    "20minutos",
+    "El Mundo",
+    "elDiario.es",
+    "Europa Press"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Ambos se reúnen este lunes a las 10:00 en Moncloa, la primera cita en 21 meses, según informan los populares.",
+   "hora": "15:01",
+   "media_id": "18042753416898036",
+   "enlace": "https://www.instagram.com/p/Dg5DJ78lYd9/",
+   "threads_id": "18078300962507891"
+  },
+  {
+   "slot": "2026-12-13#016",
+   "fecha": "2026-12-13T15:01:39.749286+00:00",
+   "seccion": "internacional",
+   "titular": "León XIV anuncia sus siete primeros cardenales, sin ningún español",
+   "noticia_id": "57abc283dab02fbf",
+   "url_fuente": "https://www.lavanguardia.com/internacional/20261213/11707379/leon-xiv-anuncia-nombramiento-siete-primeros-cardenales-pontificado.html",
+   "medios": [
+    "El Mundo",
+    "EFE"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El Papa los ha dado a conocer tras el Ángelus. Entre ellos, los arzobispos de París y Nueva York. La ceremonia será el 22 de febrero.",
+   "hora": "16:01",
+   "media_id": "18103796786657145",
+   "enlace": "https://www.instagram.com/p/Dg5J9toEdji/",
+   "threads_id": "18212577397373048"
+  },
+  {
+   "slot": "2026-12-13#017",
+   "fecha": "2026-12-13T16:01:42.377128+00:00",
+   "seccion": "cultura",
+   "titular": "'Trinity', la nueva serie de Netflix, arrasa: top 1 en 74 países",
+   "noticia_id": "8b6f64f06b42fb0b",
+   "url_fuente": "https://www.elmundo.es/television/series/2026/12/13/6b1a8d75fc6c83ed108b45a2.html",
+   "medios": [
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Con solo siete episodios, suma 13,5 millones de visualizaciones en su primera semana, según informa El Mundo.",
+   "hora": "17:01",
+   "media_id": "18045273800891073",
+   "enlace": "https://www.instagram.com/p/Dg5Q1QKkQw5/",
+   "threads_id": "18031443491927735"
+  },
+  {
+   "slot": "2026-12-13#018",
+   "fecha": "2026-12-13T17:01:39.466492+00:00",
+   "seccion": "deportes",
+   "titular": "El Atlético empata 2-2 con el Valencia y suma su cuarto partido sin ganar",
+   "noticia_id": "3b70ce7ece62a8e7",
+   "url_fuente": "https://elpais.com/deportes/futbol/2026-12-13/tropiezo-a-tropiezo-el-atletico-desata-la-crisis-en-el-metropolitano-tras-empatar-con-el-valencia.html",
+   "medios": [
+    "EL PAÍS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El equipo de Simeone cierra el año en el Metropolitano entre pitos y con dudas en defensa y en ataque, según informa EL PAÍS.",
+   "hora": "18:01",
+   "media_id": "18105849176059807",
+   "enlace": "https://www.instagram.com/p/Dg5XrrtG74h/",
+   "threads_id": "18097464479698343"
+  },
+  {
+   "slot": "2026-12-13#019",
+   "fecha": "2026-12-13T18:02:23.670724+00:00",
+   "seccion": "actualidad",
+   "titular": "Serbia eleva la seguridad militar tras la explosión de Baric, con 13 muertos",
+   "noticia_id": "735a0eca00c4f24e",
+   "url_fuente": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html",
+   "medios": [
+    "El Mundo",
+    "elDiario.es",
+    "EL PAÍS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La fábrica de explosivos Prva Iskra estalló cerca de Belgrado. Hay unos 1.800 heridos y las autoridades no descartan sabotaje.",
+   "hora": "19:01",
+   "media_id": "18140288134659153",
+   "enlace": "https://www.instagram.com/p/Dg5eok1lLCA/",
+   "threads_id": "18432546667157822"
+  },
+  {
+   "slot": "2026-12-13#020",
+   "fecha": "2026-12-13T19:02:19.246360+00:00",
+   "seccion": "actualidad",
+   "titular": "Una senadora del PP afirma que Landaluce la agredió y que pidió discreción al partido",
+   "noticia_id": "4f6362ee8e34349a",
+   "url_fuente": "https://www.lavanguardia.com/politica/20261213/11707465/senadora-pp-carmen-perez-acusa-landaluce-agresion-sexual.html",
+   "medios": [
+    "elDiario.es",
+    "El Mundo",
+    "Viva Cádiz"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Rompe su silencio un año después, tras la querella del exalcalde de Algeciras contra dos dirigentes del PP andaluz. Landaluce lo niega.",
+   "hora": "20:01",
+   "media_id": "18124175422751178",
+   "enlace": "https://www.instagram.com/p/Dg5lf8DICeV/",
+   "threads_id": "18026812496947855"
+  },
+  {
+   "slot": "2026-12-13#021",
+   "fecha": "2026-12-13T20:01:43.318763+00:00",
+   "seccion": "actualidad",
+   "titular": "Miles de personas marchan en Madrid por la educación pública tras dos meses de huelga",
+   "noticia_id": "c80d206fc229d59b",
+   "url_fuente": "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
+   "medios": [
+    "EL PAÍS",
+    "elDiario.es",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Delegación del Gobierno cifra la asistencia en 30.000 personas; los convocantes hablan de más de 200.000.",
+   "hora": "21:01",
+   "media_id": "18128129525472041",
+   "enlace": "https://www.instagram.com/p/Dg5sS_ujzmW/",
+   "threads_id": "18116150600233927"
+  },
+  {
+   "slot": "2026-12-13#022",
+   "fecha": "2026-12-13T21:01:38.375200+00:00",
+   "seccion": "politica",
+   "titular": "El PP no vetará un grupo conjunto de PNV y CC en el Congreso",
+   "noticia_id": "f0f5517eb8eb23f3",
+   "url_fuente": "https://www.20minutos.es/nacional/pp-no-pondra-trabas-que-pnv-cc-formen-grupo-congreso-por-sus-vinculos-con-partido-clavijo_7072778_0.html",
+   "medios": [
+    "20minutos.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Fuentes del PP lo justifican por su alianza con Coalición Canaria y buscan ampliar apoyos más allá de Vox.",
+   "hora": "22:01",
+   "media_id": "18443375506194309",
+   "enlace": "https://www.instagram.com/p/Dg5zJIglAKC/",
+   "threads_id": "18071579453792399"
+  },
+  {
+   "slot": "2026-12-13#023",
+   "fecha": "2026-12-13T22:01:42.738947+00:00",
+   "seccion": "economia",
+   "titular": "Gowex llega a juicio en la Audiencia Nacional doce años después",
+   "noticia_id": "d8f33d48adc0a287",
+   "url_fuente": "https://www.expansion.com/empresas/2026/12/13/caso-gowex-llega-banquillo-doce-anos-despues-escandalo.html",
+   "medios": [
+    "Expansión",
+    "Efe"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Fiscalía pide 18 años de cárcel para el fundador, Jenaro García, y para su esposa por la presunta estafa a inversores.",
+   "hora": "23:01",
+   "media_id": "18173905900467478",
+   "enlace": "https://www.instagram.com/p/Dg56CQYD-PI/",
+   "threads_id": "18075401885608815"
+  },
+  {
+   "slot": "2026-12-14#000",
+   "fecha": "2026-12-13T23:02:07.809146+00:00",
+   "seccion": "cultura",
+   "titular": "Muere Lee Majors, el actor de 'El hombre de los seis millones de dólares'",
+   "noticia_id": "b2d7cffa2f47e1e2",
+   "url_fuente": "https://www.elmundo.es/cultura/2026/12/13/6b1ebd95e4d4d8b5298b457a.html",
+   "medios": [
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El intérprete, estrella de la televisión estadounidense en los 70 y 80, falleció el sábado a los 87 años, según su esposa.",
+   "hora": "00:01",
+   "media_id": "18447294892194943",
+   "enlace": "https://www.instagram.com/p/Dg6A79CG1Wc/",
+   "threads_id": "17906404779378126"
+  },
+  {
+   "slot": "2026-12-14#001",
+   "fecha": "2026-12-14T00:01:49.334940+00:00",
+   "seccion": "deportes",
+   "titular": "El Real Madrid golea 5-0 a Osasuna en el Bernabéu",
+   "noticia_id": "f28a938d3145f732",
+   "url_fuente": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjJRQm54LUlyR2s0RjdOVVZmOTNxa0ZKc2hRaGh3R2Y2MTBGNS1FV0VrdTc5X0pkc2pIMkdaTEhqWWYyOGJWRHMxd3pZcl9NbHRpVzlRS2hwUVloNmVQcjVqUXVFdXp3ZDk1cU9pQ09wWmlEQTlRaDZXVElXelpKdDJQbXBnNFREMnlSMVNudXpkQWJkYzFWRW9DMnJYUGs1T0h4S0R2Y3NvWkpLaVl0YldZLVMxOEEwZFU4UnJncFdvUDQxU3pjR2t2VdIB3wFBVV95cUxPSWZCd2xmUnllNmE5UXBjdFpZaWgyLWR5YU9RV0NvcFBqYmFSMnlWX3Q2b3BmVnNCYjlZVHo1c1BaU1VDRDVYbVhIZ2FxRmROblU3QllJVl9EVGhXVUhITnoxNHlNd3l1ZFBKOVROWHg2LS04dEhRdkc1ZWttTzZUMUN5OW4tQ1d0S05vOGczcmZ2a0hSOTNkUFYyejBzZ0RNb3ZNRDVhb2ZTczV4bGFaWVZ5YlBxYUZfejdmYzBnZXNMcUczejF0RnI5YnRESmNqSkNldWF2TVZ0MzNjVzlv?oc=5",
+   "medios": [
+    "El País",
+    "Diario AS",
+    "La Nación",
+    "El Espectador"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Mbappé, Vinicius y Espí, entre los goleadores, en el último partido de 2026 del equipo de Mourinho en su estadio.",
+   "hora": "01:01",
+   "media_id": "17923542498249988",
+   "enlace": "https://www.instagram.com/p/Dg6HxaoFuOi/",
+   "threads_id": "18499495717105721"
+  },
+  {
+   "slot": "2026-12-14#002",
+   "fecha": "2026-12-14T01:02:21.421504+00:00",
+   "seccion": "actualidad",
+   "titular": "Cosco suspende a su directivo detenido por la trama narco del Puerto de Valencia",
+   "noticia_id": "bf416e722571e924",
+   "url_fuente": "https://elpais.com/espana/comunidad-valenciana/2026-12-13/la-multinacional-cosco-suspende-a-su-directivo-detenido-en-la-trama-de-infiltracion-de-narcos-en-el-puerto-de-valencia.html",
+   "medios": [
+    "EL PAÍS",
+    "Portada",
+    "elDiario.es",
+    "Última Hora"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Gustavo Ferrer, en prisión provisional sin fianza, queda apartado de sus funciones en CSP Spain, según informa la propia empresa.",
+   "hora": "02:01",
+   "media_id": "18129203960287930",
+   "enlace": "https://www.instagram.com/p/Dg6OtwGkT-k/",
+   "threads_id": "18137109013665036"
+  },
+  {
+   "slot": "2026-12-14#003",
+   "fecha": "2026-12-14T02:02:22.037849+00:00",
+   "seccion": "actualidad",
+   "titular": "Muere Pasqual Maragall, exalcalde de Barcelona y expresident, a los 85 años",
+   "noticia_id": "40b5dc4f18d6cff2",
+   "url_fuente": "https://www.elmundo.es/cataluna/2026/12/13/6b1d4ebae85eced17b8b457a.html",
+   "medios": [
+    "El Mundo",
+    "20minutos",
+    "elDiario.es",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Fue el alcalde de los Juegos Olímpicos de 1992 y presidió la Generalitat entre 2003 y 2006. Padecía alzhéimer desde 2007.",
+   "hora": "03:01",
+   "media_id": "18032147753874154",
+   "enlace": "https://www.instagram.com/p/Dg6VkwODNiH/",
+   "threads_id": "18125631886963575"
+  },
+  {
+   "slot": "2026-12-14#004",
+   "fecha": "2026-12-14T03:01:40.641463+00:00",
+   "seccion": "actualidad",
+   "titular": "Agreden en directo a un periodista de RAC1 en el Granada-Girona",
+   "noticia_id": "46df2b06ca7cb553",
+   "url_fuente": "https://www.eldiario.es/catalunya/aficionado-granada-intimida-directo-periodista-rac1-grito-puigdemont-prision_1_13733612.html",
+   "medios": [
+    "elDiario.es",
+    "20minutos",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Miquel Agut denuncia que un aficionado le agarró del cuello al grito de \"Puigdemont a prisión\" tras el partido en Los Cármenes.",
+   "hora": "04:01",
+   "media_id": "18160011241490796",
+   "enlace": "https://www.instagram.com/p/Dg6cV_ujgef/",
+   "threads_id": "17989442489896060"
+  },
+  {
+   "slot": "2026-12-14#008",
+   "fecha": "2026-12-14T07:02:19.060037+00:00",
+   "seccion": "actualidad",
+   "titular": "WhatsApp, Instagram y Facebook sufren una caída global este lunes",
+   "noticia_id": "d0b6affb8fa6f0f6",
+   "url_fuente": "https://elpais.com/tecnologia/2026-12-14/instagram-whatsapp-y-facebook-sufren-una-caida-que-afecta-a-miles-e-usuarios.html",
+   "medios": [
+    "EL PAÍS",
+    "Portada",
+    "20minutos",
+    "elDiario.es",
+    "Demócrata"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Los fallos arrancaron sobre las 5:00 en España, según Downdetector. Meta no ha explicado todavía el origen del problema.",
+   "hora": "08:01",
+   "media_id": "17970553587208468",
+   "enlace": "https://www.instagram.com/p/Dg635Fflgba/",
+   "threads_id": "17885438286627805"
+  },
+  {
+   "slot": "2026-12-14#009",
+   "fecha": "2026-12-14T08:01:42.116745+00:00",
+   "seccion": "actualidad",
+   "titular": "Un terremoto de magnitud 5,8 deja al menos 61 muertos en el noroeste de China",
+   "noticia_id": "5478e1ccb3335ba5",
+   "url_fuente": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html",
+   "medios": [
+    "EL PAÍS",
+    "elDiario.es",
+    "El Mundo",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Las autoridades chinas elevan a 121 los heridos. El seísmo se registró en la provincia de Gansu, con temperaturas bajo cero.",
+   "hora": "09:01",
+   "media_id": "18082263878731795",
+   "enlace": "https://www.instagram.com/p/Dg6-sJ5FnID/",
+   "threads_id": "18086111753374971"
+  },
+  {
+   "slot": "2026-12-14#010",
+   "fecha": "2026-12-14T09:01:49.481018+00:00",
+   "seccion": "sociedad",
+   "titular": "Qué son los coches VEEF y por qué dividen a Europa",
+   "noticia_id": "dda3f93677160a47",
+   "url_fuente": "https://elpais.com/clima-y-medio-ambiente/2026-12-14/que-son-los-nuevos-coches-veef-y-por-que-podrian-frenar-la-llegada-de-vehiculos-electricos.html",
+   "medios": [
+    "EL PAÍS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El Parlamento Europeo debate este martes una nueva categoría de coches que funcionarían solo con combustibles renovables.",
+   "hora": "10:01",
+   "media_id": "18226503550345246",
+   "enlace": "https://www.instagram.com/p/Dg7FkDzG6cw/",
+   "threads_id": "18115478777266254"
+  },
+  {
+   "slot": "2026-12-14#011",
+   "fecha": "2026-12-14T10:01:42.708179+00:00",
+   "seccion": "salud",
+   "titular": "Las listas de espera sanitarias siguen creciendo tres años después de la pandemia",
+   "noticia_id": "b991e583798359e5",
+   "url_fuente": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdW1YQmV5UXlKdHd2SzhpcFRWcWFUX3RBOWx5cHdMRS1WbkkyaTg3QWJnMk5NdVFVRzJCQUJZejdzNkZoaEVua2ZmdzEtZXgxREhwZXBRYnoteVpCb1hhamRmQzZ0czRRVW54TnRfQnJGeTRLNTBmX3FZQV9kV2tNNU9DY2kxSTd4SzNtTHhnQlFjeHNwUEVYbWF0bUtDa3YxNF9DNjZNQ3NTLUdWSjlWUXRaZDZ4WWhXckRvQnFtV0JEY0ZFdGRqSHg2RXRGcFpUQXJwcDdBSzJOWkljQUdXSW9zSVV5eWhKSGpLbG80THl4OEFfS2Jj0gH3AUFVX3lxTFB1bVhCZXlReUp0d3ZLOGlwVFZxYVRfdEE5bHlwd0xFLVZuSTJpODdBYmcyTk11UVVHMkJBQll6N3M2RmhoRW5rZmZ3MS1leDFESHBlcFFiei15WkJvWGFqZGZDNnRzNFFVbnhOdF9CckZ5NEs1MGZfcVlBX2RXa001T0NjaTFJN3hLM21MeGdCUWN4c3BQRVhtYXRtS0NrdjE0X0M2Nk1Dc1MtR1ZKOVZRdFpkNnhZaFdyRG9CcW1XQkRjRkV0ZGpIeDZFdEZwWlRBcnBwN0FLMk5aSWNBR1dJb3NJVXl5aEpIaktsbzRMeXg4QV9LYmM?oc=5",
+   "medios": [
+    "Redacción Médica",
+    "Infobae"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Hay 77.295 pacientes más pendientes de operar y un 17% más en consultas, según Redacción Médica.",
+   "hora": "11:01",
+   "media_id": "18116540177581216",
+   "enlace": "https://www.instagram.com/p/Dg7MaeHlqnu/",
+   "threads_id": "17931351084440768"
+  },
+  {
+   "slot": "2026-12-14#012",
+   "fecha": "2026-12-14T11:01:43.009370+00:00",
+   "seccion": "tecnologia",
+   "titular": "Una herramienta de IA lanzaba ciberataques sin que el usuario supiera programar",
+   "noticia_id": "aedb7584b4ac6f9e",
+   "url_fuente": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
+   "medios": [
+    "EL PAÍS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Investigadores suecos desactivaron ENI, que logró 118 ataques exitosos en una semana y afectó a más de un millón de personas.",
+   "hora": "12:01",
+   "media_id": "18201327706392334",
+   "enlace": "https://www.instagram.com/p/Dg7TSqNnNJm/",
+   "threads_id": "18122031509014495"
+  },
+  {
+   "slot": "2026-12-14#013",
+   "fecha": "2026-12-14T12:01:58.954501+00:00",
+   "seccion": "educacion",
+   "titular": "Diez de trece empresas recuperan lo invertido en sus aprendices de FP dual",
+   "noticia_id": "0d3c2a1dc1fb88e1",
+   "url_fuente": "https://www.magisnet.com/2026/12/la-fp-dual-intensiva-gana-peso-como-estrategia-para-captar-talento/",
+   "medios": [
+    "Magisnet",
+    "Demócrata"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Un estudio sobre la FP dual intensiva concluye que la inversión se recupera durante la formación o en menos de dos años.",
+   "hora": "13:01",
+   "media_id": "18135548606486565",
+   "enlace": "https://www.instagram.com/p/Dg7aLgxm9YJ/",
+   "threads_id": "18149380405584139"
+  },
+  {
+   "slot": "2026-12-14#014",
+   "fecha": "2026-12-14T13:02:25.892623+00:00",
+   "seccion": "actualidad",
+   "titular": "El Gobierno aprobará mañana la subida de las pensiones del 3,5% para 2027",
+   "noticia_id": "0454c1447fcc3bd3",
+   "url_fuente": "https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html",
+   "medios": [
+    "20minutos.es",
+    "Onda Cero",
+    "El Mundo",
+    "elDiario.es",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El Consejo de Ministros dará luz verde este martes a la revalorización, tras conocerse el dato definitivo del IPC de noviembre.",
+   "hora": "14:01",
+   "media_id": "18117385655238721",
+   "enlace": "https://www.instagram.com/p/Dg7hHMHEUll/",
+   "threads_id": "18118863401521183"
+  },
+  {
+   "slot": "2026-12-14#015",
+   "fecha": "2026-12-14T14:01:39.478620+00:00",
+   "seccion": "internacional",
+   "titular": "Reino Unido acusa a Rusia de un ciberataque contra su sector energético",
+   "noticia_id": "03349be4f7fb203b",
+   "url_fuente": "https://www.lavanguardia.com/internacional/20261214/11707858/reino-unido-acusa-rusia-ciberataque-sector-energetico.html",
+   "medios": [
+    "El País",
+    "BBC"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Londres atribuye al FSB un ataque ocurrido en junio, con impacto \"limitado\", y anuncia sanciones. Moscú lo niega.",
+   "hora": "15:01",
+   "media_id": "18660628897006350",
+   "enlace": "https://www.instagram.com/p/Dg7n3bkkTk_/",
+   "threads_id": "18123009340799461"
+  },
+  {
+   "slot": "2026-12-14#016",
+   "fecha": "2026-12-14T15:01:48.137925+00:00",
+   "seccion": "cultura",
+   "titular": "Rosalía estrena en Navidad la película del cierre de su gira 'Lux'",
+   "noticia_id": "f486751fbba2a3fd",
+   "url_fuente": "https://elpais.com/cultura/musica/2026-12-14/rosalia-alegrara-la-navidad-de-sus-aficionados-con-una-pelicula-sobre-el-cierre-de-la-gira-lux.html",
+   "medios": [
+    "EL PAÍS",
+    "El Mundo",
+    "Europa FM",
+    "EFE"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Amazon Music ofrecerá el concierto de Miami, con el que la artista puso fin a una gira de 57 conciertos en 17 países.",
+   "hora": "16:01",
+   "media_id": "18109744274574869",
+   "enlace": "https://www.instagram.com/p/Dg7uwtEG4lL/",
+   "threads_id": "18165695014504488"
+  },
+  {
+   "slot": "2026-12-14#017",
+   "fecha": "2026-12-14T16:01:42.214740+00:00",
+   "seccion": "deportes",
+   "titular": "Frédéric Vasseur dimite como director de Ferrari tras cuatro años",
+   "noticia_id": "6bbcb9b96be6d9fd",
+   "url_fuente": "https://www.lavanguardia.com/deportes/automovilismo/20261214/11707921/frederic-vasseur-dimite-responsable-ferrari.html",
+   "medios": [
+    "EL PAÍS",
+    "Ferrari (comunicado oficial)"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El francés deja sus cargos \"por motivos personales\" una semana después del cierre del Mundial. Benedetto Vigna asume el mando de forma interina.",
+   "hora": "17:01",
+   "media_id": "18083004500412654",
+   "enlace": "https://www.instagram.com/p/Dg71nqHkaRQ/",
+   "threads_id": "18076771085786035"
+  },
+  {
+   "slot": "2026-12-14#018",
+   "fecha": "2026-12-14T17:01:57.457845+00:00",
+   "seccion": "gastronomia",
+   "titular": "El roscón de Dabiz Muñoz se vende por primera vez por porciones",
+   "noticia_id": "ef4c77b82ca36364",
+   "url_fuente": "https://www.directoalpaladar.com/consumidores/ocho-euros-porcion-roscon-reyes-dabiz-munoz",
+   "medios": [
+    "Directo al Paladar"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Se puede probar en Bikini Bar y Casa de Comidas, en Madrid, a ocho euros la porción, sin tener que reservarlo en El Corte Inglés.",
+   "hora": "18:01",
+   "media_id": "18160677067480662",
+   "enlace": "https://www.instagram.com/p/Dg78h98ifx2/",
+   "threads_id": "17921622141259806"
+  },
+  {
+   "slot": "2026-12-14#019",
+   "fecha": "2026-12-14T18:02:14.449116+00:00",
+   "seccion": "actualidad",
+   "titular": "El CEO de Mango dice que Isak Andic nunca habló de desheredar a su hijo",
+   "noticia_id": "d6daff822b302846",
+   "url_fuente": "https://www.20minutos.es/cataluna/consejero-delegado-mango-afirma-que-jonathan-andic-estaba-encantadisimo-con-fundacion-solidaria_7073278_0.html",
+   "medios": [
+    "20minutos",
+    "El Mundo",
+    "elDiario.es",
+    "EL PAÍS",
+    "EFE"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Toni Ruiz declaró como testigo ante la jueza de Martorell, dos años después de la muerte del fundador de Mango en Montserrat.",
+   "hora": "19:01",
+   "media_id": "17930681895441009",
+   "enlace": "https://www.instagram.com/p/Dg8DaXbCbeO/",
+   "threads_id": "18044591588842244"
+  },
+  {
+   "slot": "2026-12-14#020",
+   "fecha": "2026-12-14T19:01:39.576141+00:00",
+   "seccion": "actualidad",
+   "titular": "Dos profesores en huelga, detenidos en un acto de firmas de Ayuso",
+   "noticia_id": "cb7f086c21e5a4cf",
+   "url_fuente": "https://elpais.com/espana/madrid/2026-12-14/los-dos-profesores-detenidos-en-el-acto-de-firmas-de-ayuso-sabemos-que-es-una-forma-de-meter-miedo.html",
+   "medios": [
+    "EL PAÍS",
+    "elDiario.es",
+    "Portada"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Quedaron en libertad con cargos por resistencia y atentado contra la autoridad, algo que ambos niegan. La huelga cumple dos meses.",
+   "hora": "20:01",
+   "media_id": "18653335114051133",
+   "enlace": "https://www.instagram.com/p/Dg8KNc6lLjk/",
+   "threads_id": "17949881376390638"
+  },
+  {
+   "slot": "2026-12-14#021",
+   "fecha": "2026-12-14T20:01:41.234059+00:00",
+   "seccion": "politica",
+   "titular": "Vox avisa al PP: no entrará en el Gobierno si el PPE marca sus políticas",
+   "noticia_id": "6fe406f9f8b08cd7",
+   "url_fuente": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
+   "medios": [
+    "El Mundo",
+    "Faro de Vigo",
+    "Diario en Positivo",
+    "elDiario.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El partido de Abascal responde así a la información de EL MUNDO sobre el rechazo del PPE a que Vox dirija Exteriores.",
+   "hora": "21:01",
+   "media_id": "17966487774256773",
+   "enlace": "https://www.instagram.com/p/Dg8RGW4mZuz/",
+   "threads_id": "18178126561459814"
+  },
+  {
+   "slot": "2026-12-14#022",
+   "fecha": "2026-12-14T21:01:49.404205+00:00",
+   "seccion": "economia",
+   "titular": "Hotusa prevé elevar un 20% su ebitda hasta los 312 millones en 2026",
+   "noticia_id": "fbf59a0ef1403d0f",
+   "url_fuente": "https://cincodias.elpais.com/companias/2026-12-14/hotusa-dispara-un-20-su-beneficio-hasta-los-312-millones.html",
+   "medios": [
+    "Cinco Días",
+    "Economía"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El grupo hotelero calcula una facturación de unos 1.800 millones, un 10% más que en 2025, pese a la crisis en Oriente Próximo.",
+   "hora": "22:01",
+   "media_id": "18442423771144387",
+   "enlace": "https://www.instagram.com/p/Dg8X-Npj6lX/",
+   "threads_id": "18028783976710786"
+  },
+  {
+   "slot": "2026-12-14#023",
+   "fecha": "2026-12-14T22:02:29.216639+00:00",
+   "seccion": "actualidad",
+   "titular": "Redsys admite un ciberataque que expuso datos de unas 500.000 tarjetas",
+   "noticia_id": "6574d529a5ce0cd8",
+   "url_fuente": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
+   "medios": [
+    "elDiario.es",
+    "El Confidencial",
+    "Portada",
+    "EFE",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Ocurrió en compras online del Cyber Monday. Redsys dice que no hay fraudes detectados; El Confidencial apunta a una cifra mayor.",
+   "hora": "23:01",
+   "media_id": "18123084002082676",
+   "enlace": "https://www.instagram.com/p/Dg8e5j7lDJh/",
+   "threads_id": "18654185518063484"
+  },
+  {
+   "slot": "2026-12-15#000",
+   "fecha": "2026-12-14T23:01:58.374068+00:00",
+   "seccion": "deportes",
+   "titular": "Flick avisa al Barça antes de visitar al Zaragoza en Copa",
+   "noticia_id": "49466a48e978b0d1",
+   "url_fuente": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0I3NzFxWVQ3NDZYcklydGtwcW82MmM2UWc5ak5jUDdDM0hEeXAwa1N6NEFhd1E3TjNpRkhtb19UYWpicThVb3o4R0VmNXZoWXJpb2JmQlhCSVJnYjZrQ1VwZVV1NUlhLXc3YXoxZzNqZnJwZVFLdE5Qa1pPZG5rM21TRmdoMWRoblBrdUVUZXU4TFVOcXU0?oc=5",
+   "medios": [
+    "Sports Illustrated",
+    "VAVEL.com",
+    "Deportes",
+    "Infobae"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El técnico pide \"la misma actitud que en Málaga\" y prevé rotaciones en el estreno copero ante un equipo de Primera Federación.",
+   "hora": "00:01",
+   "media_id": "17886660510535307",
+   "enlace": "https://www.instagram.com/p/Dg8ltyQlV4c/",
+   "threads_id": "18353775661253170"
+  },
+  {
+   "slot": "2026-12-15#001",
+   "fecha": "2026-12-15T00:01:58.274772+00:00",
+   "seccion": "gastronomia",
+   "titular": "Aena registra 22,9 millones de pasajeros en España en noviembre, un 1,9% más",
+   "noticia_id": "1fcc31feee6c71b3",
+   "url_fuente": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb2FPV2lHMXpHVFFsN0VrM2NENG9FbmlwM0NGRjd4NUtieHdPR2pMSEc2ZEs4TF82ZXNUWTMxX3ZfY3pIOFBHdDJlc1dZM3lydGVuSVRHRjlQY0ZaWmxGVHgyWlpmUkQxbjA1WVBBSlNGbGptNTRETDFlaXFwLU1XUmtybVBaZVhBdjdrRjI3czJjUGNnNHlNRzdMSDB1Zk1RU0VuT3IxeHZQYjE2eFHSAbMBQVVfeXFMT0Y2U1JySkQxaVh1UFNuRERENDdZUUljMjl2V2hFY1hJUDZsZ3lrT2wwOTdMRUFTNy1PMFI3ak5JbWp1RjBMZTNTZG4wMjVFZWhPeU1BcXY4UFZpZF9SRU1UZjZuODRqUWJTZDlMaFU0NDlWZkxPRU1SMENMVnNJcDlCV2V1enBPcEkxVEVUVV94SHRWUFZNVXpmRmhIQjgwVU5oN0NUdTV4XzBzTFBROVJBams?oc=5",
+   "medios": [
+    "Demócrata",
+    "El Economista",
+    "Actualidad Aeroespacial"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Los aeropuertos españoles siguen al alza y el gestor ya supera los 310 millones de viajeros en lo que va de año.",
+   "hora": "01:01",
+   "media_id": "18104535791437159",
+   "enlace": "https://www.instagram.com/p/Dg8skngiSDL/",
+   "threads_id": "17916871722584888"
+  },
+  {
+   "slot": "2026-12-15#002",
+   "fecha": "2026-12-15T01:01:46.350752+00:00",
+   "seccion": "actualidad",
+   "titular": "Muere un estudiante de la Universidade de Vigo en una avalancha en Bulgaria",
+   "noticia_id": "dd021ba9d1d66e67",
+   "url_fuente": "https://www.eldiario.es/galicia/muere-avalancha-estudiante-universidade-vigo-durante-erasmus-bulgaria_1_13736349.html",
+   "medios": [
+    "elDiario.es",
+    "Portada",
+    "El País",
+    "ABC",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Cursaba un Erasmus+ y el alud se produjo durante una visita a una zona de montaña, según confirma la universidad.",
+   "hora": "02:01",
+   "media_id": "18180275767489173",
+   "enlace": "https://www.instagram.com/p/Dg8zbLSDlcA/",
+   "threads_id": "18095664098246090"
+  },
+  {
+   "slot": "2026-12-15#003",
+   "fecha": "2026-12-15T02:01:38.566392+00:00",
+   "seccion": "actualidad",
+   "titular": "Putin niega en el G-20 que lo de Ucrania sea una invasión y Europa le responde",
+   "noticia_id": "a91c19ae903c11fc",
+   "url_fuente": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
+   "medios": [
+    "EL PAÍS",
+    "Portada",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El líder ruso intervino por videoconferencia en la cumbre de Doral (EE UU), a la que Trump no invitó a Zelenski.",
+   "hora": "03:01",
+   "media_id": "17921248320510435",
+   "enlace": "https://www.instagram.com/p/Dg86SltmT2J/",
+   "threads_id": "18136807291810454"
+  },
+  {
+   "slot": "2026-12-15#004",
+   "fecha": "2026-12-15T03:01:46.478412+00:00",
+   "seccion": "politica",
+   "titular": "Vox se incorporará al traspaso de poderes entre Sánchez y Feijóo",
+   "noticia_id": "6b87fef2a7d30522",
+   "url_fuente": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+   "medios": [
+    "El Mundo",
+    "El País",
+    "Política",
+    "Grupo Animal"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Feijóo pidió a Vox que participe tras reunirse dos horas con Sánchez en La Moncloa y entregarle una lista de seis asuntos.",
+   "hora": "04:01",
+   "media_id": "18353121520267476",
+   "enlace": "https://www.instagram.com/p/Dg9BK4QkRSz/",
+   "threads_id": "18106290674538540"
+  },
+  {
+   "slot": "2026-12-15#005",
+   "fecha": "2026-12-15T04:01:50.124197+00:00",
+   "seccion": "economia",
+   "titular": "El BCE elige aves y ríos para la nueva serie de billetes de euro",
+   "noticia_id": "fd725841c8395080",
+   "url_fuente": "https://elpais.com/economia/2026-12-14/asi-sera-el-nuevo-diseno-de-los-billetes-de-euro.html",
+   "medios": [
+    "Cinco Días",
+    "El País",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Los nuevos billetes llegarán a partir de 2030 y dejan atrás los arcos y puentes. Descartan figuras como Cervantes o Marie Curie.",
+   "hora": "05:01",
+   "media_id": "18292064470288557",
+   "enlace": "https://www.instagram.com/p/Dg9ICvTkUZm/",
+   "threads_id": "18038995937672028"
+  },
+  {
+   "slot": "2026-12-15#006",
+   "fecha": "2026-12-15T05:01:46.875810+00:00",
+   "seccion": "finanzas",
+   "titular": "El euríbor baja al 3,287% y la media de diciembre queda en el 3,314%",
+   "noticia_id": "25df43de8e3b4c28",
+   "url_fuente": "https://www.expansion.com/mercados/euribor/2026/12/14/euribor-hoy-euribor-diario-baja-3-287-media-mensual-registra-minimo-repunte.html",
+   "medios": [
+    "Expansión"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El dato diario del lunes 14 recorta 0,011 puntos respecto al viernes, según los datos que recoge Expansión.",
+   "hora": "06:01",
+   "media_id": "17981801964151959",
+   "enlace": "https://www.instagram.com/p/Dg9O5sKAAQn/",
+   "threads_id": "18070075817671733"
+  },
+  {
+   "slot": "2026-12-15#007",
+   "fecha": "2026-12-15T06:01:56.449031+00:00",
+   "seccion": "vivienda",
+   "titular": "KPMG ve difícil llegar al millón de viviendas y calcula hasta 700.000",
+   "noticia_id": "359357e50ee9d3f5",
+   "url_fuente": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZEFyWmVXWEh3UGdKWEREMUNWTmFYTTdPYlFNUlZUeUEwQldoaE9qeUhJcEhrQktZeGFzTUZ0WTRaNDB3OWJmc1VBMnhVV0hjX0xpYW03QS1FdmRldktkRXpWank0QVZwM0l5NkJVX0lKeXlnY183R0ZMQkJsYzMyQ2xjaWpERWQ3ZVJCYWlGRDlEdnVBREZULXQ2TS1iQdIBowFBVV95cUxPV2tPaVQxZFZVcEt1TXMzRl94Y2pjMG4tV2QyZ3pRS0RCcUdfU2tMRUt0T3R6SXFYNG9zdFI5c1JuMnVMMlU5MFNVWXNyc0Q3TFdSNHBacFpRZFJrNlc3WmFYZUV4dkI1bFJmc3VZdkkwOUQ4THJtZHRYbWNnZU9GU1ZMcHMwTUl3VlZ4ZHBIZDdxa0VKdU1Ua3NWbU5XUk1ybHhJ?oc=5",
+   "medios": [
+    "El Boletín",
+    "COPE",
+    "El Economista"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Los precios suben un 26% desde 2023, según El Economista, y la oferta no sigue el ritmo de la demanda de hogares.",
+   "hora": "07:01",
+   "media_id": "18120929876112694",
+   "enlace": "https://www.instagram.com/p/Dg9VwOglL45/",
+   "threads_id": "17891873169491756"
+  },
+  {
+   "slot": "2026-12-15#008",
+   "fecha": "2026-12-15T07:02:19.783718+00:00",
+   "seccion": "actualidad",
+   "titular": "Venezuela indulta a más de 1.000 personas del \"conflicto político\"",
+   "noticia_id": "a2b80e4e03f56ac9",
+   "url_fuente": "https://www.eldiario.es/internacional/venezuela-indulta-1-000-personas-vinculadas-conflicto-politico_1_13736589.html",
+   "medios": [
+    "elDiario.es",
+    "EL PAÍS",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Delcy Rodríguez habla del \"indulto más grande de la historia\"; más de 300 de los beneficiados estaban presos, según su anuncio.",
+   "hora": "08:01",
+   "media_id": "18666273550016637",
+   "enlace": "https://www.instagram.com/p/Dg9cs0HEYTA/",
+   "threads_id": "18504618892109720"
+  },
+  {
+   "slot": "2026-12-15#009",
+   "fecha": "2026-12-15T08:01:57.220288+00:00",
+   "seccion": "sociedad",
+   "titular": "La gripe se acelera en España y llega a las puertas de la Navidad",
+   "noticia_id": "4325011b9ecd98e1",
+   "url_fuente": "https://www.lavanguardia.com/vida/20261215/11708494/gripe-emprende-rapida-subida-amenaza-lleno-dias-navidad.html",
+   "medios": [
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La positividad en centros de salud sube del 8,8% al 15,1% en una semana, según el Instituto de Salud Carlos III.",
+   "hora": "09:01",
+   "media_id": "18459525535125123",
+   "enlace": "https://www.instagram.com/p/Dg9jg3HFZE1/",
+   "threads_id": "18257750722310529"
+  },
+  {
+   "slot": "2026-12-15#010",
+   "fecha": "2026-12-15T09:02:28.886527+00:00",
+   "seccion": "actualidad",
+   "titular": "Detenido un concejal del PP de Ribeira en la operación contra Sito Miñanco",
+   "noticia_id": "47a8431bd8904950",
+   "url_fuente": "https://www.elmundo.es/galicia/2026/12/15/6b210018fdddff73658b4585.html",
+   "medios": [
+    "El Mundo",
+    "El País",
+    "elDiario.es",
+    "Cadena SER"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Eladio Muñiz, edil en A Coruña, está presuntamente implicado en la trama que intentó introducir cinco toneladas y media de cocaína.",
+   "hora": "10:01",
+   "media_id": "18127932187933170",
+   "enlace": "https://www.instagram.com/p/Dg9qcGglS2F/",
+   "threads_id": "18118774133462610"
+  },
+  {
+   "slot": "2026-12-15#011",
+   "fecha": "2026-12-15T10:01:38.447709+00:00",
+   "seccion": "tecnologia",
+   "titular": "Muse, el agente de IA de Meta, llega a WhatsApp en España",
+   "noticia_id": "3e48edf9647a9718",
+   "url_fuente": "https://www.xataka.com/robotica-e-ia/que-ese-monigote-que-acaba-aparecer-tu-whatsapp-que-puedes-hacer-agente-ia-muse",
+   "medios": [
+    "Xataka"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Un icono de peluche animado aparece en los chats, de momento en iPhone, y no se puede quitar de la app.",
+   "hora": "11:01",
+   "media_id": "17877353160645295",
+   "enlace": "https://www.instagram.com/p/Dg9xNIwkUKn/",
+   "threads_id": "17936044488163135"
+  },
+  {
+   "slot": "2026-12-15#012",
+   "fecha": "2026-12-15T11:02:22.317937+00:00",
+   "seccion": "actualidad",
+   "titular": "Adif reabre el jueves la alta velocidad Madrid-Sevilla con el 60% de trenes",
+   "noticia_id": "78ec55af4a82937c",
+   "url_fuente": "https://elpais.com/economia/2026-12-15/adif-reabrira-la-linea-madrid-sevilla-de-alta-velocidad-el-jueves-17-de-diciembre.html",
+   "medios": [
+    "EL PAÍS",
+    "Portada",
+    "El Mundo",
+    "elDiario.es",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La línea estaba cerrada desde el accidente de Urda del 28 de octubre. El servicio subirá al 100% en unos dos meses, según Adif.",
+   "hora": "12:01",
+   "media_id": "18152870179562066",
+   "enlace": "https://www.instagram.com/p/Dg94KVcm1AT/",
+   "threads_id": "17872457055678575"
+  },
+  {
+   "slot": "2026-12-15#013",
+   "fecha": "2026-12-15T12:01:50.326895+00:00",
+   "seccion": "ciencia",
+   "titular": "La nieve sube a las cumbres: caerá 400 metros más alto a final de siglo",
+   "noticia_id": "fff823b223a58e8f",
+   "url_fuente": "https://elpais.com/clima-y-medio-ambiente/2026-12-15/la-nieve-se-retira-a-las-cumbres-en-espana-cada-vez-cae-a-cotas-mas-altas-y-durante-menos-dias.html",
+   "medios": [
+    "EL PAÍS",
+    "Aemet"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Dos estudios de la Aemet proyectan una cota más alta y una temporada de esquí hasta un 40% más corta en el escenario intermedio.",
+   "hora": "13:01",
+   "media_id": "18134560291839395",
+   "enlace": "https://www.instagram.com/p/Dg9--TBITF2/",
+   "threads_id": "18205631836390227"
+  },
+  {
+   "slot": "2026-12-15#014",
+   "fecha": "2026-12-15T13:01:47.483497+00:00",
+   "seccion": "internacional",
+   "titular": "Rusia y Ucrania hacen el mayor canje de prisioneros de la guerra",
+   "noticia_id": "4d676b64588bb487",
+   "url_fuente": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
+   "medios": [
+    "EL PAÍS",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Más de 3.400 militares serán liberados el 15 y 16 de diciembre en Bielorrusia, con 1.702 presos por cada bando.",
+   "hora": "14:01",
+   "media_id": "18106034750426778",
+   "enlace": "https://www.instagram.com/p/Dg-F1WyEX07/",
+   "threads_id": "17972566311217545"
+  },
+  {
+   "slot": "2026-12-15#015",
+   "fecha": "2026-12-15T14:01:41.891185+00:00",
+   "seccion": "cultura",
+   "titular": "'La bola negra' iguala el récord de nominaciones a los Goya con 20",
+   "noticia_id": "c6acfaabfaf340c1",
+   "url_fuente": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
+   "medios": [
+    "El País",
+    "El Mundo",
+    "Fotogramas"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La película de los Javis lidera la 41ª edición, por delante de 'El ser querido' (14) y 'Amarga Navidad' (9). La gala será el 6 de febrero.",
+   "hora": "15:01",
+   "media_id": "18121355482826370",
+   "enlace": "https://www.instagram.com/p/Dg-MsDLkWBy/",
+   "threads_id": "18088769693721943"
+  },
+  {
+   "slot": "2026-12-15#016",
+   "fecha": "2026-12-15T15:01:46.134198+00:00",
+   "seccion": "deportes",
+   "titular": "Alcaraz, primer nombre confirmado para el Godó 2027",
+   "noticia_id": "9fe81c7307a023ee",
+   "url_fuente": "https://www.lavanguardia.com/deportes/tenis/20261215/11708884/carlos-alcaraz-encabezara-godo-2027.html",
+   "medios": [
+    "Barcelona Open Banc Sabadell"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El tenista murciano, dos veces campeón en Barcelona, buscará su tercer título en el torneo del 10 al 18 de abril.",
+   "hora": "16:01",
+   "media_id": "18062870792569830",
+   "enlace": "https://www.instagram.com/p/Dg-TjcQFkFa/",
+   "threads_id": "17969316834248848"
+  },
+  {
+   "slot": "2026-12-15#017",
+   "fecha": "2026-12-15T16:01:54.405144+00:00",
+   "seccion": "gastronomia",
+   "titular": "Tres pueblos españoles, entre los mejores destinos rurales de 2026",
+   "noticia_id": "00b777255c0102b3",
+   "url_fuente": "https://www.traveler.es/articulos/mejores-pueblos-turisticos-2026",
+   "medios": [
+    "Condé Nast Traveler España"
+   ],
+   "formato": "carrusel",
+   "entradilla": "ONU Turismo distingue a Baños de Montemayor, Estella-Lizarra y Garachico entre los 49 Best Tourism Villages de esta edición.",
+   "hora": "17:01",
+   "media_id": "17919826875664885",
+   "enlace": "https://www.instagram.com/p/Dg-ac3VmuSf/",
+   "threads_id": "18078414899488899"
+  },
+  {
+   "slot": "2026-12-15#018",
+   "fecha": "2026-12-15T17:01:54.103723+00:00",
+   "seccion": "consumo",
+   "titular": "11 de 23 panettones de chocolate suspenden la cata de la OCU",
+   "noticia_id": "400bbec07e382369",
+   "url_fuente": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQX3o0QmEzLUE0enlLRHRPV0VHd1pLMkp2UElNbnpqU3pKbnJueGVvQ0Zpd0Q1RENiYkJXb3Q5UTlXc3BQTjJzR3dYWGR5cHc0cFQyQ3loSWNlOHBOYThtZW8yRVI3T0QwbFNzN1c5cXltNTlrYk8xdElodFpmY2FIS0ZqUkxVc0pNTzNWdlREMEpWTzFHSjFxdm9jTnFlWC0yVno0SEtVQW4tMDVFakF2d3NlNTZZa1c4aEtwU1RUZDFkUkxmUFc1LXR3QWp6VUJ1c2p2WERXR0tsSDlsVHNkM1hZNERRRlFXUFd0VG9ZaW1ZVWJvNlVwYmFDZVpfWk5ZNHc3TUZlNkhob1hCVXBkMy1FNGdHc2psbEVlbUphUnVXRGRkSVRiM3VhMVl4d9IByAJBVV95cUxQVi0wVUcyREdTNUJVQUNUNW9tc3RLRkx1SUlaTU9WQmItMVc3aWhmMUo1RVJJNDYwbnhKb0NRVzduTURfckNSTEZMT2R4Mk1xdlVqMWJmWnpBOUVkMWRISmpRdHRMY1BDRHNvSlhrdWNiTlpOQTQwNDRWc3lTdXAzamd3MGhxSzhWa04yWkhQUEpJU0FMMXMwbVlkQkxpMFJZUHFvOVI0YzRUWVdxY1kxQVZpSG9KR2RuSGNaMkpzXzJYUUMzSms3Z21nWmxORHRBNUFJSHBpOXhCS2laZDBzMmNTM1pZNERnSmxqZld6X0xDSnNwbkhLb2xaU3J4MFNMZm1ITFN4ekpVeUFMMjFNLXRCNEpIMXR2Xy1vZVZjdTVwNkkwb2FhYkxnTWhGQ3lCem1SSXpZbk5HUVp3YlRBRE9haVJJQThN?oc=5",
+   "medios": [
+    "Infobae",
+    "Ahora León"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La OCU analizó 23 panettones de chocolate de supermercado y casi la mitad no supera la prueba de sabor.",
+   "hora": "18:01",
+   "media_id": "18126203986932141",
+   "enlace": "https://www.instagram.com/p/Dg-hSDMFIUw/",
+   "threads_id": "18293135938288636"
+  },
+  {
+   "slot": "2026-12-15#019",
+   "fecha": "2026-12-15T18:01:44.848265+00:00",
+   "seccion": "actualidad",
+   "titular": "Condenan a 12 años a Fernández Díaz por la operación Kitchen",
+   "noticia_id": "9754e2755b08e8ea",
+   "url_fuente": "https://www.elmundo.es/espana/2026/12/15/6b214383fc6c834c298b45c5.html",
+   "medios": [
+    "El Mundo",
+    "El País",
+    "ABC",
+    "elDiario.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Audiencia Nacional también condena a Martínez, Pino, Villarejo, Gómez Gordo y al chófer de Bárcenas. La sentencia no es firme.",
+   "hora": "19:01",
+   "media_id": "18113572121575228",
+   "enlace": "https://www.instagram.com/p/Dg-oKE8li27/",
+   "threads_id": "17995697579862273"
+  },
+  {
+   "slot": "2026-12-15#020",
+   "fecha": "2026-12-15T19:01:45.618922+00:00",
+   "seccion": "politica",
+   "titular": "El Gobierno no descarta indultar a García Ortiz pese al rechazo de Feijóo",
+   "noticia_id": "4e647c81fb3a08e9",
+   "url_fuente": "https://www.20minutos.es/nacional/gobierno-no-descarta-indultar-garcia-ortiz-semana-que-viene-pese-oposicion-expresa-feijoo-su-reunion-con-sanchez_7073692_0.html",
+   "medios": [
+    "20minutos.es",
+    "Política",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La portavoz Elma Saiz recuerda que \"queda por delante un Consejo de Ministros\". El Supremo confirma 39.009 euros en costas para el ex fiscal general.",
+   "hora": "20:01",
+   "media_id": "17922260706469776",
+   "enlace": "https://www.instagram.com/p/Dg-vCJ9D1Zs/",
+   "threads_id": "18136754735511250"
+  },
+  {
+   "slot": "2026-12-15#021",
+   "fecha": "2026-12-15T20:01:49.111628+00:00",
+   "seccion": "economia",
+   "titular": "Santander prevé superar los 15.000 millones de beneficio en 2026",
+   "noticia_id": "5107890009ebfff8",
+   "url_fuente": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-espera-superar-este-ano-los-15000-millones-en-beneficio-ordinario-por-primera-vez-en-su-historia.html",
+   "medios": [
+    "Cinco Días",
+    "Expansión"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Ana Botín lo ha avanzado en la junta extraordinaria: sería la primera vez que el banco supera esa cifra de beneficio ordinario.",
+   "hora": "21:01",
+   "media_id": "18111914944973649",
+   "enlace": "https://www.instagram.com/p/Dg-17VLgfKA/",
+   "threads_id": "17870730951679011"
+  },
+  {
+   "slot": "2026-12-15#022",
+   "fecha": "2026-12-15T21:01:39.422488+00:00",
+   "seccion": "finanzas",
+   "titular": "Iberdrola pagará 0,275 euros por acción en febrero: cómo cobrarlo",
+   "noticia_id": "69b7101f1b029605",
+   "url_fuente": "https://www.expansion.com/inversion/2026/12/15/cobrar-proximo-dividendo-iberdrola.html",
+   "medios": [
+    "Expansión"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El dividendo a cuenta sube un 8,7% y el último día para tener derecho a él es el 11 de enero, según informa la compañía.",
+   "hora": "22:01",
+   "media_id": "18031901456869204",
+   "enlace": "https://www.instagram.com/p/Dg-8xPxjyHo/",
+   "threads_id": "18654058843040425"
+  },
+  {
+   "slot": "2026-12-15#023",
+   "fecha": "2026-12-15T22:01:39.343551+00:00",
+   "seccion": "vivienda",
+   "titular": "El índice para actualizar el alquiler baja al 2,32%, su mínimo desde febrero",
+   "noticia_id": "a919fb27d06707ce",
+   "url_fuente": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdk5xXy1zc3oweVpOZVBZNTNZQlVFZnBOV1RONVg3Z281TW5YckRqUW5HQTlSeTVNUTQ5dU82ZDRXaXNGVjdMeDdad1BMUTRPaWNLWVlTa2JwVlZfMTZHMm5TaU9lNm1pOWNQVmVkTE0zaExLamhXN3Bua29uRnItQnlQR3FLT3RyLUNJOE5zWlBOelI4YWtiVGVaNDVJZ1k2TTVHZ2htak9TYm5HVkVWOV9BVGpsZm50TWdaaFFtc1NBQ2VmT3pwTnNuTk9nMzc3X2QxUWRXQ09Qekh3X05HZE1WNGV3aGVsblhKYnRQaDh1UzYzQVJJTWY0QTRpdDjSAZoCQVVfeXFMT0dPQWI2bS1pakRZMG4xT2JYSE5jbjl3QURvcGNLYk9FVmtmakxLM1FuenRGMk0zV0hKZ2NLVjFCelA2amtPNFhrOTNyQnJqMncyRjZWSWRpdk44Vi0td0xaYWNUWVdWTk9MR3VxQ3paOC1EcktWTy1pbkV4NDh2d2l0QlVSdjRJbVhnMjhadURaUGhHN1hwVjlZd0lfb0l3eXFaal9lMkhNRW12eVZMcExyMHgxU1ZXZHJ4SmhMWTlwdGZfYmRKVl95amZkZU4yMDVpTjNfdjRLUzlrZUVQbU9RUFZiT0VUM1JMVWZNa3hzQjJILXROQlRlNC1rdTFOZDMzUmNIbmpYa1F6U1c1ZGNuQUk4cl9pZndn?oc=5",
+   "medios": [
+    "Infobae",
+    "La Razón",
+    "Radio Intereconomía",
+    "El Boletín"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Con el dato de noviembre del índice de referencia del INE, los caseros podrán subir la renta como máximo un 2,32%.",
+   "hora": "23:01",
+   "media_id": "17962185498279286",
+   "enlace": "https://www.instagram.com/p/Dg_Dm7NI61h/",
+   "threads_id": "18116208374270249"
+  },
+  {
+   "slot": "2026-12-16#000",
+   "fecha": "2026-12-15T23:02:22.770965+00:00",
+   "seccion": "actualidad",
+   "titular": "Cataluña despide con honores de Estado a Pasqual Maragall",
+   "noticia_id": "0750037158d48c6f",
+   "url_fuente": "https://www.elmundo.es/cataluna/2026/12/15/6b21738621efa0550c8b458c.html",
+   "medios": [
+    "El Mundo",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La capilla ardiente del ex president, fallecido a los 85 años, abre este miércoles de 9.00 a 21.00 horas en el Palau de la Generalitat.",
+   "hora": "00:01",
+   "media_id": "18136043698619793",
+   "enlace": "https://www.instagram.com/p/Dg_Klk4DVJ9/",
+   "threads_id": "18165297082499406"
+  },
+  {
+   "slot": "2026-12-16#001",
+   "fecha": "2026-12-16T00:02:19.739344+00:00",
+   "seccion": "actualidad",
+   "titular": "Nuek, la plataforma de pagos de Indra, suspende su servicio por un ciberataque",
+   "noticia_id": "71e5bd684d66b3c2",
+   "url_fuente": "https://www.lavanguardia.com/dinero/20261215/11709134/plataforma-pagos-indra-suspende-servicio-sufrir-ciberataque.html",
+   "medios": [
+    "20minutos.es",
+    "elDiario.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La antigua Minsait Payments tiene más de 150 clientes. Indra dice que no hay indicios de robo de datos y que el servicio ya se ha normalizado.",
+   "hora": "01:01",
+   "media_id": "18124732328082332",
+   "enlace": "https://www.instagram.com/p/Dg_RaHsFIuF/",
+   "threads_id": "17974034106198840"
+  },
+  {
+   "slot": "2026-12-16#002",
+   "fecha": "2026-12-16T01:01:42.608710+00:00",
+   "seccion": "actualidad",
+   "titular": "El Gobierno mantiene en 2027 la tabla de cuotas de los autónomos de 2026",
+   "noticia_id": "e3612acd8aef3bc9",
+   "url_fuente": "https://www.eldiario.es/economia/gobierno-prorroga-cuotas-autonomos-2026-2027_1_13737571.html",
+   "medios": [
+    "elDiario.es",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Lo incluye el decreto de pensiones del martes. Sube la base máxima un 4,7%, hasta 5.342 euros al mes, y también el tipo del MEI.",
+   "hora": "02:01",
+   "media_id": "18084167801760284",
+   "enlace": "https://www.instagram.com/p/Dg_YOzEmRtP/",
+   "threads_id": "17920889640509990"
+  },
+  {
+   "slot": "2026-12-16#003",
+   "fecha": "2026-12-16T02:01:51.571731+00:00",
+   "seccion": "politica",
+   "titular": "El TC suspende las ayudas al cine de Castilla y León impugnadas por el Gobierno",
+   "noticia_id": "bcdfd507c2a067fc",
+   "url_fuente": "https://www.20minutos.es/nacional/constitucional-suspende-las-ayudas-cine-castilla-leon-impugnadas-por-gobierno-central-por-considerarlas-censura_7073716_0.html",
+   "medios": [
+    "20minutos.es",
+    "Política"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El Pleno admite a trámite por unanimidad el recurso del Ejecutivo, lo que paraliza las dos convocatorias durante cinco meses, según fuentes jurídicas.",
+   "hora": "03:01",
+   "media_id": "18139232008778643",
+   "enlace": "https://www.instagram.com/p/Dg_fGzjEbuK/",
+   "threads_id": "18103196441428686"
+  },
+  {
+   "slot": "2026-12-16#004",
+   "fecha": "2026-12-16T03:01:54.951044+00:00",
+   "seccion": "economia",
+   "titular": "El Ibex pierde los 18.900 puntos lastrado por la banca y las dudas sobre la IA",
+   "noticia_id": "305c7de23febca12",
+   "url_fuente": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/la-bolsa-y-el-ibex-35.html",
+   "medios": [
+    "Cinco Días",
+    "Valencia Plaza",
+    "La Razón",
+    "Estrategias de Inversión"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El selectivo español cede un 0,7% mientras el Brent baja más de un 2% y marca su nivel más bajo desde agosto, según Cinco Días.",
+   "hora": "04:01",
+   "media_id": "18149834929717488",
+   "enlace": "https://www.instagram.com/p/Dg_l_h1EX-f/",
+   "threads_id": "18007841076001635"
+  },
+  {
+   "slot": "2026-12-16#005",
+   "fecha": "2026-12-16T04:02:54.836958+00:00",
+   "seccion": "actualidad",
+   "titular": "El Constitucional suspende la ley del 'concebido no nacido' de Ayuso",
+   "noticia_id": "3a2909bba645c95e",
+   "url_fuente": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
+   "medios": [
+    "EL PAÍS",
+    "elDiario.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Al admitir el recurso del Gobierno, la norma madrileña queda en suspenso cinco meses mientras el tribunal estudia el fondo.",
+   "hora": "05:01",
+   "media_id": "17892047319491761",
+   "enlace": "https://www.instagram.com/p/Dg_s8zNm-p8/",
+   "threads_id": "17961477726279334"
+  },
+  {
+   "slot": "2026-12-16#006",
+   "fecha": "2026-12-16T05:01:39.479169+00:00",
+   "seccion": "vivienda",
+   "titular": "El alquiler sube un 5,3% en un año en Extremadura",
+   "noticia_id": "b9a73e3c8587cfe1",
+   "url_fuente": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlZTUTk0Y1hVRmJKaXdwb2xSb3o3ZDdGcDJYYXhfSGxERkZCODR1MVpEa3VIdXpibUlkaHZHQTVXbzBkYmd0RmxoYXBRU0ZVVzl4b1JleWs0U08tTE52ZWhqcm9KeGJxbVJZT1VhcHBLcWk5cFJ3aXFIUkVVeWc4dUt3eS1iOGpLTlpLemZCVVpJc3ZkQ29xcDhiZXU4ME9LdjhwNzJ4TmRJdHRBTjNfTXllWU1zMW83VXZ3MHpiZVkwalBjTVQwS2Ffek9LQmw5RXY1dmJ3QVNBZGhIYVBYSXRn0gHiAUFVX3lxTE5sSGhlN09tR0hKRXEwaFd3cTZPb2M3SWVGZUdiTDBLWXpNYTEyWTJJZlRCWlQ4R1lKdFRWTVZlVElkRVh4WUVsejB5NVAyaGJsRWY0aDl3UkVmTWtxNmRKNUZGaDBpTVRjUkpIY09jU09DS0lIdVc0ZG9TM0JteV83Y1pSQUlMUHA3R2h6eUJQU0FObW5rU1ZkRnp0b0c2aGdkbDBaWnhDSGhfekJCVENfRXZnZUI0Y0xGeWwyaTRIbGZEYUt4cTI1d3hLMi0wMDlGOHZVYjhlNjl2dkJfUk1pY3c?oc=5",
+   "medios": [
+    "Onda Cero",
+    "Región Digital",
+    "Surco CLM",
+    "El Periódico Extremadura"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Según Fotocasa, el precio en noviembre fue un 5,3% mayor que un año antes. En tres años el aumento llega al 29%.",
+   "hora": "06:01",
+   "media_id": "18435467170144978",
+   "enlace": "https://www.instagram.com/p/Dg_zqDBEVnE/",
+   "threads_id": "17924819937241538"
+  },
+  {
+   "slot": "2026-12-16#007",
+   "fecha": "2026-12-16T06:02:20.759058+00:00",
+   "seccion": "actualidad",
+   "titular": "Delcy Rodríguez advierte a Feijóo por las inversiones españolas en Venezuela",
+   "noticia_id": "1479f393c9273822",
+   "url_fuente": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
+   "medios": [
+    "EL PAÍS",
+    "elDiario.es",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La presidenta encargada pide a la UE retirar sus sanciones y anuncia mañana un acuerdo con Repsol. Feijóo responde: \"Hemos ayudado mucho\".",
+   "hora": "07:01",
+   "media_id": "18176652679468014",
+   "enlace": "https://www.instagram.com/p/Dg_6oYLkZSd/",
+   "threads_id": "18395202319227843"
+  },
+  {
+   "slot": "2026-12-16#008",
+   "fecha": "2026-12-16T07:01:54.827551+00:00",
+   "seccion": "sociedad",
+   "titular": "Los docentes de Madrid superan los 60 días de huelga y marchan de nuevo",
+   "noticia_id": "1933e9f336f8c063",
+   "url_fuente": "https://elpais.com/educacion/2026-12-15/los-docentes-de-madrid-siguen-firmes-tras-mas-de-60-dias-de-huelga-educativa-la-comunidad-no-nos-escucha.html",
+   "medios": [
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Es la huelga educativa más larga de la región, según El País. La Consejería no negocia con el comité de huelga.",
+   "hora": "08:01",
+   "media_id": "18118870016135224",
+   "enlace": "https://www.instagram.com/p/DhABcJRG_8s/",
+   "threads_id": "18120206738028341"
+  },
+  {
+   "slot": "2026-12-16#009",
+   "fecha": "2026-12-16T08:02:14.213491+00:00",
+   "seccion": "actualidad",
+   "titular": "La UE fija las cuotas de pesca de 2027: 140 días en el Mediterráneo",
+   "noticia_id": "e0f64c1b8e16af6a",
+   "url_fuente": "https://www.elmundo.es/economia/2026/12/16/6b222d46e4d4d84f788b45a2.html",
+   "medios": [
+    "El Mundo",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "España apoya el pacto del Mediterráneo, tres días menos que este año, pero vota en contra del reparto para el Atlántico.",
+   "hora": "09:01",
+   "media_id": "18117336551155737",
+   "enlace": "https://www.instagram.com/p/DhAIWDJkcXx/",
+   "threads_id": "18393290176238100"
+  },
+  {
+   "slot": "2026-12-16#010",
+   "fecha": "2026-12-16T09:01:46.556246+00:00",
+   "seccion": "tecnologia",
+   "titular": "Project Vellum: Meta planeó comprar millones de libros para entrenar su IA",
+   "noticia_id": "6068fb3207036cf4",
+   "url_fuente": "https://www.xataka.com/robotica-e-ia/project-vellum-asi-planeaba-meta-comprar-destruir-millones-libros-para-entrenar-su-ia",
+   "medios": [
+    "Xataka",
+    "Politico",
+    "404 Media"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Documentos de las demandas por derechos de autor muestran que Meta barajó comprar un millón de libros por hasta 80 millones de dólares.",
+   "hora": "10:01",
+   "media_id": "17903070366398700",
+   "enlace": "https://www.instagram.com/p/DhAPJgXleFr/",
+   "threads_id": "18050981066831142"
+  },
+  {
+   "slot": "2026-12-16#011",
+   "fecha": "2026-12-16T10:02:07.866681+00:00",
+   "seccion": "educacion",
+   "titular": "Vicens Vives pacta un ERE para 97 empleados, 25 menos de los previstos",
+   "noticia_id": "31859f05f2d85301",
+   "url_fuente": "https://www.magisnet.com/2026/12/vicens-vives-acuerda-un-ere-para-97-empleados-y-reduce-en-25-las-salidas-previstas/",
+   "medios": [
+    "Magisnet"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La editorial rebaja de 122 a 97 los despidos tras negociar con la plantilla. En Gráficas Instar se mantienen 21 afectados.",
+   "hora": "11:01",
+   "media_id": "18177319420418039",
+   "enlace": "https://www.instagram.com/p/DhAWDvOlV5x/",
+   "threads_id": "17933884878428330"
+  },
+  {
+   "slot": "2026-12-16#012",
+   "fecha": "2026-12-16T11:02:35.261387+00:00",
+   "seccion": "actualidad",
+   "titular": "Ciberataque a Redsys: así puedes saber si tu tarjeta está afectada",
+   "noticia_id": "18aa60418c0ba0c3",
+   "url_fuente": "https://www.lavanguardia.com/economia/20261216/11709750/tarjeta-afectada-ciberataque-redsys.html",
+   "medios": [
+    "Diario AS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El ataque comprometió datos de medio millón de tarjetas, unas 397.000 de bancos españoles. No hay fraudes identificados por ahora.",
+   "hora": "12:01",
+   "media_id": "18084305489400373",
+   "enlace": "https://www.instagram.com/p/DhAc-4xFjDc/",
+   "threads_id": "18102907946395767"
+  },
+  {
+   "slot": "2026-12-16#013",
+   "fecha": "2026-12-16T12:01:48.058666+00:00",
+   "seccion": "internacional",
+   "titular": "Un ataque ruso con misiles balísticos deja al menos siete muertos en Kiev",
+   "noticia_id": "5d8be829ba000cda",
+   "url_fuente": "https://www.elmundo.es/internacional/2026/12/16/6b222c7521efa0af718b4585.html",
+   "medios": [
+    "elmundo",
+    "AFP",
+    "Reuters"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Según el alcalde, Vitali Klitschko, hay también heridos y cortes de calefacción en dos distritos de la capital ucraniana.",
+   "hora": "13:01",
+   "media_id": "18153945316559945",
+   "enlace": "https://www.instagram.com/p/DhAjwutEXRr/",
+   "threads_id": "18115250510259729"
+  },
+  {
+   "slot": "2026-12-16#014",
+   "fecha": "2026-12-16T13:01:50.383029+00:00",
+   "seccion": "cultura",
+   "titular": "Supersubmarina agota las entradas de su concierto de regreso",
+   "noticia_id": "1fa61e4b1a6bc1fa",
+   "url_fuente": "https://elpais.com/cultura/2026-12-16/supersubmarina-agota-las-entradas-de-su-concierto-de-regreso-en-menos-de-dos-horas.html",
+   "medios": [
+    "EL PAÍS",
+    "Cadena SER",
+    "Infobae"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Los billetes para el show del 2 de marzo de 2027 volaron en menos de dos horas, según informa EL PAÍS.",
+   "hora": "14:01",
+   "media_id": "18082998611484974",
+   "enlace": "https://www.instagram.com/p/DhAqm_smy_I/",
+   "threads_id": "17997864816081089"
+  },
+  {
+   "slot": "2026-12-16#015",
+   "fecha": "2026-12-16T14:01:48.475988+00:00",
+   "seccion": "deportes",
+   "titular": "Louzán defiende ante la Asamblea de la RFEF su sueldo extra en Novanet",
+   "noticia_id": "229b70d4ff614349",
+   "url_fuente": "https://elpais.com/deportes/futbol/2026-12-16/louzan-defiende-la-legalidad-del-sueldo-extra-de-novanet-y-ataca-a-rubiales-ante-la-asamblea-de-la-rfef.html",
+   "medios": [
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El presidente asegura que actuó conforme a la ley, mientras las territoriales críticas mantienen su malestar.",
+   "hora": "15:01",
+   "media_id": "18134225039491778",
+   "enlace": "https://www.instagram.com/p/DhAxfPUG1gQ/",
+   "threads_id": "18109637273641513"
+  },
+  {
+   "slot": "2026-12-16#016",
+   "fecha": "2026-12-16T15:02:34.453110+00:00",
+   "seccion": "actualidad",
+   "titular": "La Fiscalía Europea pide investigar a Buxadé y que se levante su inmunidad",
+   "noticia_id": "123c532135107194",
+   "url_fuente": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+   "medios": [
+    "El País",
+    "ABC",
+    "elDiario.es",
+    "20minutos",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La EPPO solicita al Parlamento Europeo retirar la inmunidad al jefe de la delegación de Vox por presuntas irregularidades en contratos.",
+   "hora": "16:01",
+   "media_id": "17907318111673070",
+   "enlace": "https://www.instagram.com/p/DhA4bb1FY5e/",
+   "threads_id": "18110195174381276"
+  },
+  {
+   "slot": "2026-12-16#017",
+   "fecha": "2026-12-16T16:01:16.246673+00:00",
+   "seccion": "actualidad",
+   "titular": "Bruselas denuncia a España ante la justicia europea por la temporalidad pública",
+   "noticia_id": "2db65475455e602e",
+   "url_fuente": "https://www.elmundo.es/economia/2026/12/16/6b22af8c21efa01d198b459a.html",
+   "medios": [
+    "El Mundo",
+    "El País",
+    "Infobae"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Comisión Europea lleva al TJUE dos expedientes por discriminación y abuso de contratos temporales de empleados públicos.",
+   "hora": "17:00",
+   "media_id": "17923303029542051",
+   "enlace": "https://www.instagram.com/p/DhA_KAyG9OQ/",
+   "threads_id": "18116285015337815"
+  },
+  {
+   "slot": "2026-12-16#018",
+   "fecha": "2026-12-16T17:01:57.727266+00:00",
+   "seccion": "actualidad",
+   "titular": "Un proyectil israelí mata a cascos azules de la ONU en el sur de Siria",
+   "noticia_id": "1d04a0067a7e7f4d",
+   "url_fuente": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html",
+   "medios": [
+    "El Mundo",
+    "20minutos",
+    "El País",
+    "elDiario.es",
+    "EFE",
+    "Haaretz"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Israel admite que su artillería alcanzó \"por error\" una instalación de la ONU y promete investigar. Las cifras de víctimas varían según la fuente.",
+   "hora": "18:01",
+   "media_id": "18123609311321275",
+   "enlace": "https://www.instagram.com/p/DhBGHd3mHBO/",
+   "threads_id": "18122902987771300"
+  },
+  {
+   "slot": "2026-12-16#019",
+   "fecha": "2026-12-16T18:02:02.392809+00:00",
+   "seccion": "politica",
+   "titular": "PP, Gobierno y Vox inician mañana en Moncloa el traspaso de poderes",
+   "noticia_id": "30bde393d1a169cc",
+   "url_fuente": "https://www.20minutos.es/nacional/pp-pedira-informes-ejecucion-gasto-presupuestario-primera-reunion-con-moncloa-que-tendra-lugar-este-jueves_7074271_0.html",
+   "medios": [
+    "20minutos.es",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El PP pedirá informes de ejecución y gasto para preparar los Presupuestos de 2027 y 2028. Vox confirma que asistirá.",
+   "hora": "19:01",
+   "media_id": "18117390881239398",
+   "enlace": "https://www.instagram.com/p/DhBM_N4oXnl/",
+   "threads_id": "18007894539015692"
+  },
+  {
+   "slot": "2026-12-16#020",
+   "fecha": "2026-12-16T19:01:48.383675+00:00",
+   "seccion": "economia",
+   "titular": "Las cotizadas españolas reparten un récord de más de 43.000 millones en dividendos",
+   "noticia_id": "7982934c4bc99e42",
+   "url_fuente": "https://www.lavanguardia.com/economia/20261216/11709964/cotizadas-espana-elevan-15-dividendos-record-43-353-millones.html",
+   "medios": [
+    "BME"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Según el informe anual de BME, el reparto sube un 15% y supera cualquier otro año registrado, incluido el de 2014.",
+   "hora": "20:01",
+   "media_id": "18613560082065944",
+   "enlace": "https://www.instagram.com/p/DhBT1RoD0Gs/",
+   "threads_id": "18124849604105789"
+  },
+  {
+   "slot": "2026-12-16#021",
+   "fecha": "2026-12-16T20:02:21.109707+00:00",
+   "seccion": "finanzas",
+   "titular": "El euríbor sube por segundo día y se sitúa en el 3,323%",
+   "noticia_id": "bd2b57b26ee43242",
+   "url_fuente": "https://www.expansion.com/mercados/euribor/2026/12/16/euribor-hoy-16-diciembre-euribor-enfila-maximos.html",
+   "medios": [
+    "Expansión"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La media provisional de diciembre es del 3,314%, más de un punto por encima de la de hace un año, según Expansión.",
+   "hora": "21:01",
+   "media_id": "18001984832833759",
+   "enlace": "https://www.instagram.com/p/DhBaw3MDzIv/",
+   "threads_id": "18123389339073886"
+  },
+  {
+   "slot": "2026-12-16#022",
+   "fecha": "2026-12-16T21:01:29.822052+00:00",
+   "seccion": "vivienda",
+   "titular": "La compraventa de viviendas se hunde un 22,4% en octubre",
+   "noticia_id": "81c9b82e2ce2df40",
+   "url_fuente": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdjZxeWZDY3ptQWFLdHhZLU5UemdwWmpqaW1ENmRWWXJmUkxfRnBRMS0yNjktU3Q5bG1lUXZ4MkRrT3hmN3B2S0JjcEZQNWpEYmtZTEh4UUt1RmRNQTE0QnZXb1ZWbE0wNGs1ekViVHVUZTBWVkFfaHdiSHhUYXBfM1pnaHlia2NLSVJIanlhOVhvZFY1emt2aFpBLWYtMmVUS2QtQ0J1aF8ycU53VGxzcFNRLXFVcXFUTjJ5M2pJaUl4X2plQTIxRnRGZ3BYUG1kbDFVZWhhVEY3NTdyUVp0MzNiMkZNRjjSAecBQVVfeXFMTmFSaWtoelYycWh5TmNHdlpLYXFzSk5LTVRpSnFaSGNpNTZkNEd0YnQ5SHotVUVfRlRYWkpUZzBka2h5UVNjUXU2bkhEY1pDU1ExN01DMERHSWxaUFo1OF9xT0VmLWh0MlZYeHRTTnYyMXE0TWZBNnZ3cTBXbXJJU2FpdC11aW00M0tva1dPVGdaSWVZSHVOQzhPVGE2U1NzdVVtTWpMXzNHY0JBV1V0UFZqVnRDT0xBbm80MnJOYmJpZjhJY19OYUlPSlFDdDdzN19UX1djdU1mRUkxMzFMS2JFVlVLbTE0?oc=5",
+   "medios": [
+    "LaSexta",
+    "Diario Palentino",
+    "EL PAÍS",
+    "Idealista",
+    "Rankia"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Según el INE, es el mayor descenso en tres años, según recoge Idealista, frente a octubre de 2025.",
+   "hora": "22:01",
+   "media_id": "18668416474007328",
+   "enlace": "https://www.instagram.com/p/DhBhgVQCflS/",
+   "threads_id": "18123525949791029"
+  },
+  {
+   "slot": "2026-12-16#023",
+   "fecha": "2026-12-16T22:01:41.862369+00:00",
+   "seccion": "empleo",
+   "titular": "Los repartidores a domicilio convocan huelga en Navidad y Año Nuevo",
+   "noticia_id": "4db27330020f138e",
+   "url_fuente": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNa215UVpsOENfdjAtd2ZTZzQ0UkNSVVd5UzI3SFFxbVZLN25NMmRoRWoyV01VSkJvYWtIMHpTRnJpZVFybjRpZmVsMWpXY0NXQTVMS2dOMUt0MnlIYlV3V0VBdzkzS0FaU2pjcXYta2xCTnUwc0VEcUctVzVPUEZ4alh2a2l4WWZPOS1KdWh4THVudWRFVXhfQl9Yd0hGTzB5WkxwelhhMUJ5Tkp0YU51c1NmeHFaRzBpcmU5dXJwRnF6dUYyUVBWZUhDSm5QNVRmZVV6ZEdUYnpyZHpkbHRtTVJNdjY3bzB4dTAwRzhyeEFGdmxhUDUyR3JJZ3nSAYICQVVfeXFMUEpSRVZnTldQcE01SGh3SnRuS2JEeWowY1k3TG9KQWtsZjItYmVidkNQRVBYb1RXVmllRVhjQXZfM0R6RWdmZzJfM1FobE16eWRwMi1NZnl6alZueEw4WE1wS005Tk1jdkZGZVQyVmJEakNfV250cUlTZjl3SGFIQ1lna2pQZ0hfdHI4OFhZVmttd3JDUUI1eTRxM0JTMWFobTl3RFVZY25zU2J4bF9xdWdSNmVKdWxaRE1ZbnBLaXNKRGdkajVpNWVLcTZMYkx1NE5QNldqcGZROEQ5ei0tMlNRN2loSXNJVXlObUJzZ2YtdGxGVl9CbFNYVWZwZjAtV1l3?oc=5",
+   "medios": [
+    "La Opinión A Coruña",
+    "El Español",
+    "GaliciaXa",
+    "Cadena SER",
+    "GaliciaPress"
+   ],
+   "formato": "carrusel",
+   "entradilla": "CCOO llama a la primera huelga estatal del sector. En Galicia afectaría a unos 1.500 empleados, según La Opinión.",
+   "hora": "23:01",
+   "media_id": "18123353047999712",
+   "enlace": "https://www.instagram.com/p/DhBobaECdOB/",
+   "threads_id": "18037743041884841"
+  },
+  {
+   "slot": "2026-12-17#000",
+   "fecha": "2026-12-16T23:00:53.169606+00:00",
+   "seccion": "consumo",
+   "titular": "Almejas y centollas: así evolucionan los precios del marisco en Navidad",
+   "noticia_id": "a802d23280ad4694",
+   "url_fuente": "https://www.trendencias.com/gourmet/nuria-pescadera-precio-marisco-navidad-almeja-se-puede-comprar-ahora-a-28-euros-kilo-congelar-nochebuena-llega-a-90-plaza-a-140-supermercado",
+   "medios": [
+    "Trendencias"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Según una pescadera de Santiago, las almejas costaban hasta 42 €/kg a inicios de diciembre y se dispararon en Nochebuena de 2025.",
+   "hora": "00:00",
+   "media_id": "17920463436494315",
+   "enlace": "https://www.instagram.com/p/DhBvMTAkSiu/",
+   "threads_id": "17922014682544711"
+  },
+  {
+   "slot": "2026-12-17#001",
+   "fecha": "2026-12-17T00:01:50.009802+00:00",
+   "seccion": "actualidad",
+   "titular": "Detenido Nacho Vidal por una presunta agresión sexual",
+   "noticia_id": "cc2e3ef403b446dd",
+   "url_fuente": "https://www.elmundo.es/comunidad-valenciana/2026/12/16/6b22ac09fc6c8340638b45a8.html",
+   "medios": [
+    "El Mundo",
+    "elDiario.es",
+    "El País",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Guardia Civil arrestó al actor, de 52 años, en Enguera (Valencia), según fuentes de la investigación.",
+   "hora": "01:01",
+   "media_id": "18613981639064599",
+   "enlace": "https://www.instagram.com/p/DhB2KGdFYPI/",
+   "threads_id": "17918835678476099"
+  },
+  {
+   "slot": "2026-12-17#002",
+   "fecha": "2026-12-17T01:01:44.980289+00:00",
+   "seccion": "politica",
+   "titular": "Fernández Díaz recurrirá su condena de 12 años por la operación Kitchen",
+   "noticia_id": "8c62e683f7b0739f",
+   "url_fuente": "https://www.lavanguardia.com/politica/20261217/11710413/exministro-interior-jorge-fernandez-diaz-recurrira-condena-12-anos-operacion-kitchen.html",
+   "medios": [
+    "El Confidencial",
+    "20minutos",
+    "EL PAÍS",
+    "EFE"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El PSOE pedirá prisión para los condenados; Bárcenas no lo hará y la Fiscalía Anticorrupción aún lo estudia.",
+   "hora": "02:01",
+   "media_id": "18127420246934346",
+   "enlace": "https://www.instagram.com/p/DhB9A3iofNt/",
+   "threads_id": "17953606494065151"
+  },
+  {
+   "slot": "2026-12-17#003",
+   "fecha": "2026-12-17T02:01:38.257064+00:00",
+   "seccion": "economia",
+   "titular": "Hernández de Cos, nombrado oficialmente presidente del BCE",
+   "noticia_id": "b0f112fa4718ecfa",
+   "url_fuente": "https://www.elmundo.es/economia/2026/12/16/6b230735fc6c8312718b457c.html",
+   "medios": [
+    "El Mundo",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El Consejo Europeo ratifica al español, que sucederá a Christine Lagarde a partir del 8 de febrero de 2027.",
+   "hora": "03:01",
+   "media_id": "18140910610571127",
+   "enlace": "https://www.instagram.com/p/DhCD3A0lFfS/",
+   "threads_id": "17883306546633654"
+  },
+  {
+   "slot": "2026-12-17#004",
+   "fecha": "2026-12-17T03:01:58.744155+00:00",
+   "seccion": "finanzas",
+   "titular": "Los bancos suben lo que pagan por el ahorro antes de la reunión del BCE",
+   "noticia_id": "91a9940e32d98499",
+   "url_fuente": "https://www.expansion.com/ahorro/2026/12/17/banca-dispara-remuneracion-ahorro-bce.html",
+   "medios": [
+    "Expansión"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Según Expansión, varias entidades mejoraron ayer depósitos y cuentas ante la subida de tipos que se descuenta hoy.",
+   "hora": "04:01",
+   "media_id": "18205313245390935",
+   "enlace": "https://www.instagram.com/p/DhCKw2QlOby/",
+   "threads_id": "18122504056808981"
+  },
+  {
+   "slot": "2026-12-17#005",
+   "fecha": "2026-12-17T04:01:37.787526+00:00",
+   "seccion": "vivienda",
+   "titular": "Palma licita 745 viviendas de alquiler de precio limitado",
+   "noticia_id": "51e6dd09a5f9acf3",
+   "url_fuente": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNc1pucTJiUEJOUloxZDBJYVhNUlZSVy05NGtWcHAtRmxBYzZGZHhfTlExdEdhMWtlckpvdHhtSks1SndoaXE2UUNaMXFLVGsyV0xTYTI0SzhJWTljNW0yRlNMUGEySjNPLV9Lc3RZWHd0cnp3Wnl3czZmOWxsdnpCdU1vYTk2RTUxSy1oWGFjcGFraVZoM2IyRmdyS2JJZTRzUVBRTHk2NzZzaW4tVFc1M3p4SGRabTg5cWs0NWRLUUxlSUZBR1RSWWN3ZGkyMno1NEZyaE9hTmNmdGlpLTZ1TTVraXdHRUFzcmtkNVBxUnM?oc=5",
+   "medios": [
+    "Economía de Mallorca",
+    "Canal 4 Diario",
+    "Cadena SER",
+    "Diario de Mallorca"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Es la segunda fase del Plan Municipal de Vivienda, con inversión privada de más de 100 millones, según Economía de Mallorca.",
+   "hora": "05:01",
+   "media_id": "18125675587746222",
+   "enlace": "https://www.instagram.com/p/DhCRlLYHNO-/",
+   "threads_id": "17975738748190885"
+  },
+  {
+   "slot": "2026-12-17#006",
+   "fecha": "2026-12-17T05:02:04.663779+00:00",
+   "seccion": "empleo",
+   "titular": "Acuerdo en la sanidad privada de Murcia: nuevo convenio tras 14 años",
+   "noticia_id": "f8f758677ba9793d",
+   "url_fuente": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZS1RcjlUdHlvM1lPTkVXNEktaWJaLUdoVFpGbERodW1NUTJ1eGRxY01SN3p0THhQM1U5bmNERlNpNW5JRTJlRENCX1F2eGo5WkpMWnVmNEpZRENJTHA3ejJuN3MybTdUc1podm5QZExNTmZFR1EwbDUwTWREMFRWdkgyN0tBbHBmNF9UM2dmdmFEbUdFQ2tSVlprMWJHaTItbHhUaGxrSjBmTHJEV0Zpci14eHNWUGJFY3JlN0FkRUM?oc=5",
+   "medios": [
+    "Onda Regional de Murcia | ORM",
+    "La Verdad",
+    "La Opinión de Murcia",
+    "Cadena SER"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Patronal y sindicatos cierran el convenio colectivo, que según los medios mejora condiciones salariales y laborales de casi 7.000 trabajadores.",
+   "hora": "06:01",
+   "media_id": "18345106201279272",
+   "enlace": "https://www.instagram.com/p/DhCYgxejYr8/",
+   "threads_id": "18018732917994768"
+  },
+  {
+   "slot": "2026-12-17#007",
+   "fecha": "2026-12-17T06:01:50.822075+00:00",
+   "seccion": "sociedad",
+   "titular": "María Jesús Lamas, nominada para dirigir la Agencia Europea de Medicamentos",
+   "noticia_id": "6b1ec1e6bfe4ef21",
+   "url_fuente": "https://www.lavanguardia.com/vida/20261216/11710112/espanola-maria-jesus-lamas-sera-nueva-directora-ejecutiva-agencia-europea-medicamentos.html",
+   "medios": [
+    "AEMPS",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La actual directora de la AEMPS logra dos tercios de los votos del consejo de la EMA, pero aún falta su nombramiento formal.",
+   "hora": "07:01",
+   "media_id": "17951023332371745",
+   "enlace": "https://www.instagram.com/p/DhCfXAYjn5K/",
+   "threads_id": "18143733874633888"
+  },
+  {
+   "slot": "2026-12-17#008",
+   "fecha": "2026-12-17T07:02:24.435151+00:00",
+   "seccion": "actualidad",
+   "titular": "Vuelven los trenes de alta velocidad entre Madrid y Andalucía tras 50 días",
+   "noticia_id": "611737f3540a75d6",
+   "url_fuente": "https://www.eldiario.es/economia/renfe-ouigo-e-iryo-vuelven-circular-madrid-andalucia-50-dias-despues-accidente-urda_1_13742650.html",
+   "medios": [
+    "elDiario.es",
+    "20minutos",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Renfe, Ouigo e iryo retoman el servicio con el 60% de las circulaciones, tras el accidente de Urda que dejó 69 fallecidos.",
+   "hora": "08:01",
+   "media_id": "18242167042320412",
+   "enlace": "https://www.instagram.com/p/DhCmS9mkRUV/",
+   "threads_id": "17982409731173840"
+  },
+  {
+   "slot": "2026-12-17#009",
+   "fecha": "2026-12-17T08:01:56.572429+00:00",
+   "seccion": "tecnologia",
+   "titular": "Aena y SEUR confirman incidentes de seguridad con filtración de datos",
+   "noticia_id": "d71156d8a4a8647c",
+   "url_fuente": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
+   "medios": [
+    "Xataka",
+    "El Confidencial"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Se suman a Redsys y a la plataforma de pagos de Nuek (Indra) en una semana de ciberincidentes en empresas españolas.",
+   "hora": "09:01",
+   "media_id": "18124667992985512",
+   "enlace": "https://www.instagram.com/p/DhCtGg0lg-L/",
+   "threads_id": "18123948026613345"
+  },
+  {
+   "slot": "2026-12-17#010",
+   "fecha": "2026-12-17T09:01:55.801880+00:00",
+   "seccion": "actualidad",
+   "titular": "Trump veta la ley que obligaba a publicar más archivos de Epstein",
+   "noticia_id": "36aaa77c4f5156da",
+   "url_fuente": "https://www.elmundo.es/internacional/2026/12/17/6b23806afc6c83e01b8b457e.html",
+   "medios": [
+    "El Mundo",
+    "El País",
+    "elDiario.es",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El Congreso aprobó la norma con 419 votos a favor y 4 en contra en la Cámara baja. Este jueves se vota si se anula el veto.",
+   "hora": "10:01",
+   "media_id": "18175013773467222",
+   "enlace": "https://www.instagram.com/p/DhCz-lJm-7I/",
+   "threads_id": "17936255172163084"
+  },
+  {
+   "slot": "2026-12-17#011",
+   "fecha": "2026-12-17T10:01:54.619931+00:00",
+   "seccion": "ciencia",
+   "titular": "Hallan en La Rioja fósiles de 236 millones de años del \"abuelo\" de los dinosaurios",
+   "noticia_id": "336850cff8f22394",
+   "url_fuente": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNenlKOW9RaEwxcGxBc1NycTZsQS1pWWxmMXZUTjBUTnU2SWxrbldnczZCSVNNTEc5eUN6SFNNRE1XNEdyc2dYN1JBQ2FpeUJEcTlTQ3JpY0F5eUpNcEwzaGZ5ZVlwS19xTjZHZXdzbnVsUERGajJZaWtLS1hyQ0J4NFE1aGV0SVdzVTc1Ujdlb3RFVmI0Y1A5b2NqZVNiRjRLU0ZLdF8yUkpvZ3U2aGczanJXUG9IaV9hY0FCeWt0VmRlSXc2T1NWazI0UUE4eEFaTEluRUE4dmhpS1VUT3FGcXAzVEN1UW5CT3c?oc=5",
+   "medios": [
+    "Heraldo Binario",
+    "La Voz del Interior",
+    "0221",
+    "Diario El Norte",
+    "El Destape"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Investigadores del Conicet y la UNLP identifican al pariente más cercano de los dinosaurios conocido hasta ahora, según medios argentinos.",
+   "hora": "11:01",
+   "media_id": "18664067695039296",
+   "enlace": "https://www.instagram.com/p/DhC60sRG9bW/",
+   "threads_id": "18358433020264259"
+  },
+  {
+   "slot": "2026-12-17#012",
+   "fecha": "2026-12-17T11:01:45.060916+00:00",
+   "seccion": "internacional",
+   "titular": "La ONU sigue sin sucesor para Guterres a dos semanas de su salida",
+   "noticia_id": "23aa28d28de55b4e",
+   "url_fuente": "https://www.lavanguardia.com/internacional/20261217/11710801/onu-vuelve-fracasar-intento-elegir-nuevo-secretario-general.html",
+   "medios": [
+    "El Mundo",
+    "Reuters",
+    "PassBlue",
+    "Financial Times",
+    "The Guardian"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El Consejo de Seguridad fracasa en su undécimo sondeo informal: ningún candidato logra los apoyos necesarios.",
+   "hora": "12:01",
+   "media_id": "18158253910529113",
+   "enlace": "https://www.instagram.com/p/DhDBrSLmyvy/",
+   "threads_id": "18157345603543836"
+  },
+  {
+   "slot": "2026-12-17#013",
+   "fecha": "2026-12-17T12:01:35.611740+00:00",
+   "seccion": "cultura",
+   "titular": "'La bola negra', de los Javis, pasa el primer corte de los Oscar en cinco categorías",
+   "noticia_id": "09a968708d98ad1c",
+   "url_fuente": "https://www.lavanguardia.com/cultura/cine/20261217/11710781/bola-negra-javis-supera-primer-corte-oscar-cinco-categorias.html",
+   "medios": [
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La película suma además 20 nominaciones a los Goya, igualando el récord de 'El buen patrón', según informa el medio.",
+   "hora": "13:01",
+   "media_id": "18379356880245644",
+   "enlace": "https://www.instagram.com/p/DhDIhInlWm6/",
+   "threads_id": "18135714367704410"
+  },
+  {
+   "slot": "2026-12-17#014",
+   "fecha": "2026-12-17T13:01:56.273930+00:00",
+   "seccion": "deportes",
+   "titular": "Detienen de nuevo al exciclista Óscar Freire por presuntas lesiones a su exmujer",
+   "noticia_id": "0dfb3d33bc88cd61",
+   "url_fuente": "https://www.lavanguardia.com/deportes/ciclismo/20261217/11710778/exciclista-oscar-freire-vuelve-detenido-agredir-exmujer.html",
+   "medios": [
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El triple campeón del mundo, de 50 años, está detenido por un presunto delito de lesiones, según fuentes policiales citadas por El País.",
+   "hora": "14:01",
+   "media_id": "18154079974483264",
+   "enlace": "https://www.instagram.com/p/DhDPbrKmx71/",
+   "threads_id": "18669903358045704"
+  },
+  {
+   "slot": "2026-12-17#015",
+   "fecha": "2026-12-17T14:02:23.466085+00:00",
+   "seccion": "gastronomia",
+   "titular": "El marisqueo gallego cierra 2026 en mínimos históricos de ventas",
+   "noticia_id": "49f8c4ebc1e8b590",
+   "url_fuente": "https://www.directoalpaladar.com/consumidores/navidad-agonica-marisqueo-gallego-2026-para-olvidar-cofradias-que-pesca-tienen-problemas-incluso-para-llegar-a-cuota",
+   "medios": [
+    "Directo al Paladar",
+    "Agencia EFE",
+    "La Voz de Galicia"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Las lonjas suman 3.106 toneladas de bivalvos a dos semanas de acabar el año, más de un 7 % menos que en 2024.",
+   "hora": "15:01",
+   "media_id": "18460070608120596",
+   "enlace": "https://www.instagram.com/p/DhDWW7xkXBh/",
+   "threads_id": "18126286615989061"
+  },
+  {
+   "slot": "2026-12-17#016",
+   "fecha": "2026-12-17T15:01:53.178558+00:00",
+   "seccion": "consumo",
+   "titular": "Los alimentos navideños suben un 8,7 % en un año, según la OCU",
+   "noticia_id": "00a31b8845be73e5",
+   "url_fuente": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMTduS1NwXy1LRV9TVWlnM2VfdUl4UmdQeWJpX1JjeDE2TElKU0Q4YUk2YmMzWkI1TWJxN180QTBmX3Y1clFFX1ZlanVfS1lVQnlReHZyeDByeFdWZVo2Qmthd3BCbFo0MmlZMnpQSklRbms4NldUQUdaWEpFWnRVMzA5NmZfZ0VaWFcxUkNUUjYtaExiWmxPRUxHSHR4dnRrdWZFQUdlYzY0cnNE?oc=5",
+   "medios": [
+    "EFE",
+    "Demócrata",
+    "Financial Food",
+    "Forbes España",
+    "La Tribuna de Ciudad Real"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Solo en diciembre se encarecen un 4,8 %, con las almejas a la cabeza de las subidas.",
+   "hora": "16:01",
+   "media_id": "18135661795889887",
+   "enlace": "https://www.instagram.com/p/DhDdJBKG1tu/",
+   "threads_id": "18364923025216830"
+  },
+  {
+   "slot": "2026-12-17#017",
+   "fecha": "2026-12-17T16:02:11.819921+00:00",
+   "seccion": "actualidad",
+   "titular": "La Udef entra en la sede de Vox por orden de la Fiscalía Europea",
+   "noticia_id": "fc4acb9c01dfb171",
+   "url_fuente": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
+   "medios": [
+    "El Mundo",
+    "20minutos",
+    "laSexta",
+    "RTVE.es",
+    "Onda Cero"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Los agentes buscan documentación y correos en la investigación a Jorge Buxadé por presuntas irregularidades con fondos de la UE.",
+   "hora": "17:01",
+   "media_id": "18110105549650710",
+   "enlace": "https://www.instagram.com/p/DhDkEE-iV_U/",
+   "threads_id": "18217799188367427"
+  },
+  {
+   "slot": "2026-12-17#018",
+   "fecha": "2026-12-17T17:01:42.978668+00:00",
+   "seccion": "politica",
+   "titular": "La Fiscalía pide investigar a agentes marroquíes y a la Guardia Civil por Ceuta",
+   "noticia_id": "7e56d2ebaafa3551",
+   "url_fuente": "https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html",
+   "medios": [
+    "20minutos",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Pide a la jueza Tardón analizar los movimientos de 38 personas de especial interés y reconstruir el dispositivo del 30 y 31 de julio.",
+   "hora": "18:01",
+   "media_id": "17960135286292882",
+   "enlace": "https://www.instagram.com/p/DhDq35TiVPW/",
+   "threads_id": "17989654743126159"
+  },
+  {
+   "slot": "2026-12-17#019",
+   "fecha": "2026-12-17T18:01:59.005707+00:00",
+   "seccion": "economia",
+   "titular": "El BCE sube los tipos al 2,75% por tercera vez este año",
+   "noticia_id": "236f9fcd5c1f8f8c",
+   "url_fuente": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
+   "medios": [
+    "El País",
+    "El Mundo (Actualidad Económica)",
+    "Bolsamania",
+    "Cinco Días"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La subida es de 25 puntos básicos y llega pese a que la inflación de la eurozona baja al 3,7% en noviembre.",
+   "hora": "19:01",
+   "media_id": "18031783553920696",
+   "enlace": "https://www.instagram.com/p/DhDxxvNGPmU/",
+   "threads_id": "17877031269648919"
+  },
+  {
+   "slot": "2026-12-17#020",
+   "fecha": "2026-12-17T19:02:22.039118+00:00",
+   "seccion": "actualidad",
+   "titular": "Hacienda admite consultas masivas no autorizadas de datos de contribuyentes",
+   "noticia_id": "cb0d464b21eca7fb",
+   "url_fuente": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hackeo-agencia-tributaria-roban-forma-masiva-nombres-apellidos-contribuyentes_7074979_0.html",
+   "medios": [
+    "20minutos",
+    "El País",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Agencia Tributaria detectó accesos entre el 4 y el 9 de diciembre que revelaron nombres y apellidos a partir del NIF.",
+   "hora": "20:01",
+   "media_id": "18089655461333777",
+   "enlace": "https://www.instagram.com/p/DhD4sHAj3vm/",
+   "threads_id": "18119465851864563"
+  },
+  {
+   "slot": "2026-12-17#021",
+   "fecha": "2026-12-17T20:01:37.453776+00:00",
+   "seccion": "vivienda",
+   "titular": "El TSJA anula el plan que permitía el hotel de lujo del puerto de Málaga",
+   "noticia_id": "1f24c8fa1a8ff6f9",
+   "url_fuente": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/17/929669-reves-judicial-para-el-hotel-vela-de-malaga-la-justicia-tumba-el-lujoso-rascacielos",
+   "medios": [
+    "idealista/news"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El tribunal tumba la modificación del Plan Especial que habilitaba un hotel de hasta 150 metros en el dique de Levante.",
+   "hora": "21:01",
+   "media_id": "17974181679200995",
+   "enlace": "https://www.instagram.com/p/DhD_eBalP8K/",
+   "threads_id": "18360814024265520"
+  },
+  {
+   "slot": "2026-12-17#022",
+   "fecha": "2026-12-17T21:01:54.656849+00:00",
+   "seccion": "empleo",
+   "titular": "330 plazas fijas en la Base Logística de Córdoba, con un solo examen tipo test",
+   "noticia_id": "edec7aad6d585122",
+   "url_fuente": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFE4THFXNlFzRjNjUS1CZEJGZExaNVVfcXhUQkNMcWUtRmdYeDhScHo2ZHRBMUtObndOTnVUSE8tQ3NyMUNfN2dEaE8tR3M4ZW92c2VSbTM1UFFVSjR2ZlpwWlF0THhJVWw5N0pISmpuc1ZsdkFrSDlEb3NzTXdoVWN4MlIyblJLMHQwT1lzUVZ2eXdOOUtPWi14V1BWMkwtd1JWQmhva1JUd2lzaE5paXE0Y0FYbkEwcUHSAb8BQVVfeXFMTjRqLThrTjJLMmFLZ0pMdDRnRVIzMXBvX0pFNDVGMU1ZN3FsYUoyaVByOVY3ZDF2d3dxYnc4S2tsWTBkNVJPLXdfVVgzSjNnOVZXYThaeFY2TlE4M0w2R0FrbUdES1hSMm8tZUdHalZQYUE5WWlHQ2tMNE9YWE5hb2VGNTJLNXJKNmtfeUZjU3A1Qkt4ZWdWckpWTUcyTU15Nmgwb19vTUhOWGlCMlNkZ3BKS0x3RGxiNVZJdFozcGM?oc=5",
+   "medios": [
+    "ABC",
+    "UGT - Servicios Públicos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El BOE publica la convocatoria de 330 empleos fijos en Defensa. Según ABC, el plazo de solicitud empieza el viernes.",
+   "hora": "22:01",
+   "media_id": "18233199229336494",
+   "enlace": "https://www.instagram.com/p/DhEGWwJARj5/",
+   "threads_id": "18353992519250366"
+  },
+  {
+   "slot": "2026-12-17#023",
+   "fecha": "2026-12-17T22:01:55.692376+00:00",
+   "seccion": "sociedad",
+   "titular": "La DGT prevé casi 24 millones de desplazamientos por carretera en Navidad",
+   "noticia_id": "e613ef283a56da2c",
+   "url_fuente": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0VYT2FCTjBZeDJLWndsN21ic0JiV2UyOWlZNVhyazJFeTVVUzhlc1U3dWFNZzEyQjdyd2p3Q2NyeG9MNkhsSlRmMlJqNm44a0hvVFlFd2lpVW9nM2Y1TUNZYU5kZHVDcjJOeXhVcG5pTTZpbVRERnR1VzNwRGdYWlkyMVFOLU5tbl9ycUllYng2MEpOVXJUSEkxMDRyREVtZ0l2VVk5dlFzUU9aVmZFR2VEOTltS3VxOFZoODY3YzBPRzh6OGlj?oc=5",
+   "medios": [
+    "Merca2.es",
+    "EL PAÍS",
+    "Europa Press"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Tráfico calcula 23,9 millones de viajes de largo recorrido en España. El operativo especial arranca mañana.",
+   "hora": "23:01",
+   "media_id": "18141086200660193",
+   "enlace": "https://www.instagram.com/p/DhENOdoAdmO/",
+   "threads_id": "17916942666657408"
+  },
+  {
+   "slot": "2026-12-18#000",
+   "fecha": "2026-12-17T23:01:44.807974+00:00",
+   "seccion": "actualidad",
+   "titular": "Bruselas congela 1.555 millones de fondos europeos a España",
+   "noticia_id": "ab0a144e5ac12765",
+   "url_fuente": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
+   "medios": [
+    "elDiario.es",
+    "20minutos.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Comisión autoriza un desembolso de 21.322 millones, pero retiene parte del último tramo por siete hitos que considera incumplidos.",
+   "hora": "00:01",
+   "media_id": "18113960888259920",
+   "enlace": "https://www.instagram.com/p/DhEUFGckR15/",
+   "threads_id": "18115978442246929"
+  },
+  {
+   "slot": "2026-12-18#001",
+   "fecha": "2026-12-18T00:02:00.848824+00:00",
+   "seccion": "politica",
+   "titular": "El Gobierno en funciones no descarta indultar a García Ortiz",
+   "noticia_id": "a0d39010d9d59e66",
+   "url_fuente": "https://www.lavanguardia.com/politica/20261217/11711369/gobierno-funciones-evita-comprometerse-indultar-ex-fiscal-general.html",
+   "medios": [
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Bolaños no atendió la petición de PP y Vox de no firmar el indulto. La decisión se conocerá el lunes, en el Consejo de Ministros.",
+   "hora": "01:01",
+   "media_id": "17876992224641585",
+   "enlace": "https://www.instagram.com/p/DhEa-dXjt-I/",
+   "threads_id": "18198267667399705"
+  },
+  {
+   "slot": "2026-12-18#002",
+   "fecha": "2026-12-18T01:01:43.467009+00:00",
+   "seccion": "economia",
+   "titular": "Acciona reabsorbe Acciona Energía cinco años después de sacarla a Bolsa",
+   "noticia_id": "7baae95b6f750462",
+   "url_fuente": "https://cincodias.elpais.com/companias/2026-12-17/acciona-absorbe-su-filial-de-renovables-por-debajo-del-precio-de-la-salida-a-bolsa.html",
+   "medios": [
+    "Cinco Días",
+    "Actualidad Económica (El Mundo)"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La fusión valora la filial en unos 6.376 millones, por debajo de los 8.800 millones de su estreno bursátil en 2021.",
+   "hora": "02:01",
+   "media_id": "18126415210945561",
+   "enlace": "https://www.instagram.com/p/DhEhzcElUMP/",
+   "threads_id": "18419236717094407"
+  },
+  {
+   "slot": "2026-12-18#003",
+   "fecha": "2026-12-18T02:02:01.568060+00:00",
+   "seccion": "finanzas",
+   "titular": "Neinor Homes pagará 80 millones en dividendo el 31 de diciembre",
+   "noticia_id": "eebb5207c449e9b8",
+   "url_fuente": "https://www.expansion.com/inversion/2026/12/18/numero-1-dividendo-dara-campanadas-pago-80-millones-euros.html",
+   "medios": [
+    "Expansión"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Es la firma de la Bolsa española con mayor rentabilidad por dividendo estimada para 2027: un 13,7%, según Expansión.",
+   "hora": "03:01",
+   "media_id": "18122342420600752",
+   "enlace": "https://www.instagram.com/p/DhEotbHoCJJ/",
+   "threads_id": "18060054749816992"
+  },
+  {
+   "slot": "2026-12-18#004",
+   "fecha": "2026-12-18T03:01:58.753480+00:00",
+   "seccion": "vivienda",
+   "titular": "FundéuRAE elige «vivienda» como la palabra del año 2026",
+   "noticia_id": "3f276c7e18ccffd1",
+   "url_fuente": "https://www.idealista.com/news/inmobiliario/vivienda/2026/12/17/929628-vivienda-se-convierte-en-la-palabra-del-ano-segun-fundeurae",
+   "medios": [
+    "idealista/news"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La fundación impulsada por la RAE y EFE la ha preferido a otras once candidatas, entre ellas «algoritmo» y «elecciones».",
+   "hora": "04:01",
+   "media_id": "17947036710383609",
+   "enlace": "https://www.instagram.com/p/DhEvjP8lmRd/",
+   "threads_id": "18124195196050731"
+  },
+  {
+   "slot": "2026-12-18#005",
+   "fecha": "2026-12-18T04:02:18.159609+00:00",
+   "seccion": "actualidad",
+   "titular": "Pérez Dolset niega al juez haberse reunido con Sánchez en La Moncloa",
+   "noticia_id": "d1aed22f9141cc18",
+   "url_fuente": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+   "medios": [
+    "El País",
+    "20minutos",
+    "elDiario.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El empresario imputado dice que el 25 de abril de 2024 estuvo en Ferraz y rebate el informe de la UCO, que apunta a ese encuentro.",
+   "hora": "05:01",
+   "media_id": "18121208807140937",
+   "enlace": "https://www.instagram.com/p/DhE2eqVjCC8/",
+   "threads_id": "18362571001221964"
+  },
+  {
+   "slot": "2026-12-18#006",
+   "fecha": "2026-12-18T05:01:46.409967+00:00",
+   "seccion": "sociedad",
+   "titular": "Casi 4 de cada 10 mujeres de 35 a 39 años no tienen hijos, según el INE",
+   "noticia_id": "b7dbfe736df5da16",
+   "url_fuente": "https://www.lavanguardia.com/vida/20261217/11711306/vez-mas-mujeres-acercan-40-anos-intencion-madres.html",
+   "medios": [
+    "INE (Encuesta de Fecundidad 2025)"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Encuesta de Fecundidad 2025 muestra que baja la intención de ser madre: el 44,6% de las que no tienen hijos quiere tenerlos en tres años.",
+   "hora": "06:01",
+   "media_id": "17883542763563284",
+   "enlace": "https://www.instagram.com/p/DhE9SB4gNKx/",
+   "threads_id": "18136419592862545"
+  },
+  {
+   "slot": "2026-12-18#007",
+   "fecha": "2026-12-18T06:02:18.961147+00:00",
+   "seccion": "actualidad",
+   "titular": "El PP sigue negociando con Vox pese a la entrada de la UDEF en su sede",
+   "noticia_id": "e4f24c306f2d8cf2",
+   "url_fuente": "https://elpais.com/espana/2026-12-18/el-pp-aisla-su-negociacion-con-vox-de-la-investigacion-del-caso-buxade.html",
+   "medios": [
+    "EL PAÍS",
+    "El Mundo",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La investigación de la Fiscalía Europea sobre Jorge Buxadé no frena el traspaso de poderes, según informa EL PAÍS.",
+   "hora": "07:01",
+   "media_id": "18143902366647399",
+   "enlace": "https://www.instagram.com/p/DhFENbiEdmu/",
+   "threads_id": "17917785549578635"
+  },
+  {
+   "slot": "2026-12-18#008",
+   "fecha": "2026-12-18T07:01:35.562154+00:00",
+   "seccion": "tecnologia",
+   "titular": "Mistral y NVIDIA lanzan dos modelos de IA abierta para plantar cara a China",
+   "noticia_id": "7e445eaa97a98086",
+   "url_fuente": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+   "medios": [
+    "Xataka"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Mistral 5 Nano y Flash, los \"NemoChonks\", buscan rendir más usando menos parámetros activos, según informa Xataka.",
+   "hora": "08:01",
+   "media_id": "17892456306690112",
+   "enlace": "https://www.instagram.com/p/DhFK_aiFXjf/",
+   "threads_id": "18097831385489885"
+  },
+  {
+   "slot": "2026-12-18#009",
+   "fecha": "2026-12-18T08:01:50.204079+00:00",
+   "seccion": "educacion",
+   "titular": "El Banco de España invertirá 36 millones en un centro de educación financiera",
+   "noticia_id": "b991251f74041c0b",
+   "url_fuente": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVXVTT1QtOW9uMUxhWkdOSHVlWFdZTjZkZHhTY3pHeF9wRDAtTHNRZzJSY0dXZWFqcGZZcXV6VThqRXF4Y0hIcjVPNGJTcFpNbnJ1a3lvNFVydE9XVWJaNHFqVVdaTU40ekRhanl6M1gyaUpFQnJzLWhHcUR1bkRfVTI5Vjk5MS1nVVFaUG4zWG10RzN5TnFsWkJYOTR6TkRxX01wcGhXX3RqRnhWbjluS0lCcHRNbTg1cFo1eFFLS1hTN0d2QUxMVFUwUnEyY1ctT1VWQUwtamJJUnZkZXdnalFiNm5FZUJfaUM1azZRZW5mQnV2NjJISUktMVNfVVUxTExfQk5kUkpxdmxBMkduNk9CeHc4dEQy0gGsAkFVX3lxTE9SSEw4eGdfVDVzZzVJYzM5UklzRWN4XzlDb2M0Y2cyM2VBVXF1SVNlUWZFWXlWWkJETzFkbWJUNlg1WV9JdEtaVjNMdEdaaFJVZks5NlM4MWJrT2M1b2J6d3pjTkVnMUpIQ3RWWVJGX1hYWi1mMFRoWjEtVVRob0xILUFGaTJDaktiUFpOS2UxTm5yNjVKbzI2TnF2M3o0VklFNmNBbFh6ZEcxa3dleWl1Z0VBd3RHSDRGMy00dzN5emkyRlNMZGkzSW1sZWVSMkpNVE1BSW5UMjFYRjFnZDV3M3pTYmtsQ2ttb19YNEhkdGpGbm5uTlo1aDBCbHpYMnJKZmN1Z3pEclpBSHZwYjBqd1JmX3BGUmpCODJtdEthWjFSUjU4Q3ZZZ0JqVA?oc=5",
+   "medios": [
+    "Cinco Días",
+    "Revista Capital"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Rehabilitará la Quinta de Torre Arias, en Madrid, para convertirla en un espacio dedicado a la formación económica.",
+   "hora": "09:01",
+   "media_id": "17918413218576852",
+   "enlace": "https://www.instagram.com/p/DhFR34jHK1w/",
+   "threads_id": "18159596119487640"
+  },
+  {
+   "slot": "2026-12-18#010",
+   "fecha": "2026-12-18T09:02:31.664379+00:00",
+   "seccion": "actualidad",
+   "titular": "Puigdemont renuncia a su acta de diputado tras volver al Parlament",
+   "noticia_id": "7325404f7af42c3c",
+   "url_fuente": "https://elpais.com/espana/catalunya/2026-12-18/carles-puigdemont-renuncia-a-su-acta-de-diputado-necesito-mas-calle-que-escano.html",
+   "medios": [
+    "El País",
+    "El Mundo",
+    "ABC",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El líder de Junts habló en el pleno nueve años después y dijo que necesita \"más calle que escaño\".",
+   "hora": "10:01",
+   "media_id": "18150655465608072",
+   "enlace": "https://www.instagram.com/p/DhFY1LElrBM/",
+   "threads_id": "18105533168386570"
+  },
+  {
+   "slot": "2026-12-18#011",
+   "fecha": "2026-12-18T10:01:47.339628+00:00",
+   "seccion": "internacional",
+   "titular": "La UE multa a TikTok con 1.910 millones por el diseño adictivo de su app",
+   "noticia_id": "6d7f4b25fed373f4",
+   "url_fuente": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNjRvYzU2Sk5RVUJoc0V3dVlCc3NVYkxwV3NjbFljUjgyZnZEdFdRejN3bEs1Y3B3ZFREYnVmRlRPNVJLLUtrMnhnTG5tN1RxdDBWajU0WmUzOTFVUW5hUmxTLWlzcV9hOWxMREpIMUZWUVRzYWprQXJndnBOdE9PanRZYXN1ME5LMXMwd1FKOVVoS2tidzZ6eTlJVUl1dlpVXzFKd3FZYTd4TjUzOHRkR3B3RDdseGNUWm1GNFIzUHBnN3ctUE9LWDR3RjRYSzFvcW5yZV9acHpoLWVfa3lORHh0RnZrbmpEOTlKNzcwdEdZeEZrZzM1dElzSjXSAZACQVVfeXFMUERSTWxuTno0MEtEdk05Rmx4bFJaMFIzTThPSlhoel95enRMbFlnQTdNaUdRMC0tTHNlNkcxeEpUNnNBZ2pHV1FpakEyT1hlV1Z2ZnJQT3ppdU5HZXM2MVBreG1GOTdqalo4VFhFTE1hdDRDRThXZG1LMjRtQmRSOW9mSUgxalZva0VhTnhuTExOeFpZRTUwM1dZbElqc1lDX2xZZmlrdFhGNVBwTUhIQlRkdm1UcWRIWkx0U19qTXhtelA3R1llRERvSnFvZjRYaVYxclk0eVRXZGRsdU9HdWFuaHNOY1FBbVhhcGFHelVBSFZZS2Nxa2dTbVQxRmEwbU1kUDA1ZVVUWEx3WXZDOHo?oc=5",
+   "medios": [
+    "El Universal",
+    "NTN24",
+    "Noticias de Bariloche"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Bruselas también exige eliminar el scroll infinito y otras funciones que fomentan el enganche, según El Universal.",
+   "hora": "11:01",
+   "media_id": "18057332600818495",
+   "enlace": "https://www.instagram.com/p/DhFfnk9IfMl/",
+   "threads_id": "17968770351239161"
+  },
+  {
+   "slot": "2026-12-18#012",
+   "fecha": "2026-12-18T11:01:42.816945+00:00",
+   "seccion": "cultura",
+   "titular": "Eduardo Mendoza gana el Premio Umbral 2026 con 'La intriga del funeral inconveniente'",
+   "noticia_id": "fdf3fbb85dbf9a1e",
+   "url_fuente": "https://elpais.com/cultura/2026-12-18/eduardo-mendoza-gana-con-la-intriga-del-funeral-inconveniente-el-premio-francisco-umbral-2026.html",
+   "medios": [
+    "EL PAÍS",
+    "El Mundo"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El galardón al mejor libro del año, dotado con 12.000 euros, premia la novela del autor barcelonés de 83 años.",
+   "hora": "12:01",
+   "media_id": "18128932348912142",
+   "enlace": "https://www.instagram.com/p/DhFmeqMm_Ph/",
+   "threads_id": "18038606471889282"
+  },
+  {
+   "slot": "2026-12-18#013",
+   "fecha": "2026-12-18T12:01:47.235607+00:00",
+   "seccion": "deportes",
+   "titular": "El Real Madrid gana 1-3 al Real Ávila y pasa a octavos de la Copa",
+   "noticia_id": "d4e7bea64a2baa74",
+   "url_fuente": "https://elpais.com/deportes/futbol/2026-12-17/el-madrid-hace-de-madrid-en-avila.html",
+   "medios": [
+    "EL PAÍS",
+    "Marca",
+    "VAVEL.com",
+    "Infobae"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Goles de Dumfries, Espí y Vinicius ante un rival de 2ª RFEF que resistió una hora. El Ávila marcó en el 90+1 en propia puerta de Lunin.",
+   "hora": "13:01",
+   "media_id": "18103468586399954",
+   "enlace": "https://www.instagram.com/p/DhFtWYTlg8V/",
+   "threads_id": "18138567020492518"
+  },
+  {
+   "slot": "2026-12-18#014",
+   "fecha": "2026-12-18T13:02:37.287616+00:00",
+   "seccion": "actualidad",
+   "titular": "Aina Calvo dice a la jueza que sus decisiones sobre Ceuta las compartió con Marlaska",
+   "noticia_id": "7cc4fd8ff05a2769",
+   "url_fuente": "https://www.20minutos.es/nacional/numero-dos-marlaska-dice-jueza-que-sus-decisiones-gestion-crisis-ceuta-fueron-compartidas-con-ministro_7075340_0.html",
+   "medios": [
+    "20minutos",
+    "ABC",
+    "El Mundo",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La secretaria de Estado de Seguridad declaró como investigada en la Audiencia Nacional por la entrada masiva de migrantes de julio.",
+   "hora": "14:01",
+   "media_id": "18137591359749436",
+   "enlace": "https://www.instagram.com/p/DhF0USFkR9U/",
+   "threads_id": "18103570064439623"
+  },
+  {
+   "slot": "2026-12-18#015",
+   "fecha": "2026-12-18T14:02:35.325494+00:00",
+   "seccion": "actualidad",
+   "titular": "Detenidas tres personas por la presunta financiación ilegal de SALF",
+   "noticia_id": "5b8c58fd98072dca",
+   "url_fuente": "https://www.20minutos.es/nacional/policia-detiene-tres-personas-una-operacion-sobre-presunta-financiacion-ilegal-alvise-perez_7075307_0.html",
+   "medios": [
+    "20minutos",
+    "ABC",
+    "La Vanguardia",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Policía investiga aportaciones a la campaña del partido de Alvise Pérez. Un informe policial cifra en 180.713 euros la cantidad bajo sospecha.",
+   "hora": "15:01",
+   "media_id": "18159414253557714",
+   "enlace": "https://www.instagram.com/p/DhF7KrblAuK/",
+   "threads_id": "18648232813023760"
+  },
+  {
+   "slot": "2026-12-18#016",
+   "fecha": "2026-12-18T15:01:48.250944+00:00",
+   "seccion": "actualidad",
+   "titular": "Prisión sin fianza para Nacho Vidal por una presunta agresión sexual",
+   "noticia_id": "ccd4a78e060a74fc",
+   "url_fuente": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b2539adfdddff8a788b458d.html",
+   "medios": [
+    "El Mundo",
+    "elDiario.es",
+    "EL PAÍS",
+    "20minutos",
+    "Europa Press"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La jueza de Gavà acuerda también una orden de protección y prohibición de comunicación con la denunciante.",
+   "hora": "16:01",
+   "media_id": "18128292541987314",
+   "enlace": "https://www.instagram.com/p/DhGB9jyoIra/",
+   "threads_id": "17973234357194467"
+  },
+  {
+   "slot": "2026-12-18#017",
+   "fecha": "2026-12-18T16:01:52.384380+00:00",
+   "seccion": "politica",
+   "titular": "La Audiencia Nacional investiga la ley de nietos en el consulado de México",
+   "noticia_id": "22cb1ca8068e9013",
+   "url_fuente": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html",
+   "medios": [
+    "El Mundo",
+    "El País",
+    "Política"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El juez Pedraz abre causa por presuntas fechas alteradas en solicitudes de nacionalidad y otros posibles delitos.",
+   "hora": "17:01",
+   "media_id": "17971761240222576",
+   "enlace": "https://www.instagram.com/p/DhGI00gltqB/",
+   "threads_id": "18006485475062174"
+  },
+  {
+   "slot": "2026-12-18#018",
+   "fecha": "2026-12-18T17:01:59.915785+00:00",
+   "seccion": "economia",
+   "titular": "El Banco de España prevé que la inflación baje al 3,1% en 2027",
+   "noticia_id": "b494060ef054e285",
+   "url_fuente": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+   "medios": [
+    "EL PAÍS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El supervisor rebaja cinco décimas su previsión de precios, pero mantiene el crecimiento del PIB en el 2,2% para el próximo año.",
+   "hora": "18:01",
+   "media_id": "17895428931620545",
+   "enlace": "https://www.instagram.com/p/DhGPs3ZHcc7/",
+   "threads_id": "18604772917070559"
+  },
+  {
+   "slot": "2026-12-18#019",
+   "fecha": "2026-12-18T18:01:36.071010+00:00",
+   "seccion": "finanzas",
+   "titular": "El Euríbor sube por cuarto día seguido y llega al 3,348%",
+   "noticia_id": "4735513d2537f2e9",
+   "url_fuente": "https://www.expansion.com/mercados/euribor/2026/12/18/euribor-hoy-18-de-diciembre-cuarta-subida-seguida-hasta-el-3-348.html",
+   "medios": [
+    "Expansión"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La media provisional de diciembre está en el 3,318%, más de un punto por encima de la de hace un año, según Expansión.",
+   "hora": "19:01",
+   "media_id": "18124197710084716",
+   "enlace": "https://www.instagram.com/p/DhGWhY2G4BC/",
+   "threads_id": "17888374269626469"
+  },
+  {
+   "slot": "2026-12-18#020",
+   "fecha": "2026-12-18T19:01:47.015415+00:00",
+   "seccion": "vivienda",
+   "titular": "La firma de hipotecas cae un 19,6% en octubre, su mayor bajada en dos años y medio",
+   "noticia_id": "8d43f671c8f2ce1f",
+   "url_fuente": "https://www.idealista.com/news/finanzas/hipotecas/2026/12/18/929802-la-firma-de-hipotecas-retrocede-casi-un-20-en-octubre-la-mayor-caida-en-dos-anos-y",
+   "medios": [
+    "idealista/news",
+    "INE"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Se inscribieron 41.626 préstamos para comprar vivienda, según el INE. Todas las comunidades autónomas registraron descensos.",
+   "hora": "20:01",
+   "media_id": "18093497105284307",
+   "enlace": "https://www.instagram.com/p/DhGdZgiiY9S/",
+   "threads_id": "18097941992199397"
+  },
+  {
+   "slot": "2026-12-18#021",
+   "fecha": "2026-12-18T20:01:50.830090+00:00",
+   "seccion": "actualidad",
+   "titular": "Renfe confirma un ciberataque con robo de datos de usuarios registrados",
+   "noticia_id": "92f167302d83356e",
+   "url_fuente": "https://www.20minutos.es/nacional/renfe-ciberataque-11-diciembre-robo-datos-usuarios_7075539_0.html",
+   "medios": [
+    "20minutos",
+    "El Mundo",
+    "elDiario.es",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Según la operadora, el acceso no autorizado comenzó el 11 de diciembre y no consta que se filtraran datos bancarios ni DNI.",
+   "hora": "21:01",
+   "media_id": "18102889793106832",
+   "enlace": "https://www.instagram.com/p/DhGkSgAGt_I/",
+   "threads_id": "18138211591823640"
+  },
+  {
+   "slot": "2026-12-18#022",
+   "fecha": "2026-12-18T21:00:21.438615+00:00",
+   "seccion": "sociedad",
+   "titular": "La borrasca Diane llega a España con olas de unos 10 metros y nieve",
+   "noticia_id": "df06144b6a070d4d",
+   "url_fuente": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0dmYTNveHN0VVQ1WnRiS0RxTlNmaUNsdndkLWMxTGFiQmRCUl9LQ0l2QlJ2Rm16b25YZWxQTG1meGNpMUlUempkb0I5SWRxa3F5akpnTDk2QlBXSFpxWEs0WHZCbG1MZmZNSlhRYy1ZQktNV2N4elBCMHpWc0NJc29lM2Fwc0lENXZzRUtWT3IxTnBwYTVaR19BRDUxbTJNUC0xdFlXSdIBrAFBVV95cUxPbXd3MTAwXzZxSkxHZTRTV0tYY291QXR0UExwUFZoRHkzMnRZSEQ2QTBSOFpEQ1pqa2VHNzM0RFRjMUJneW5GSUVYMDZraXdvZ2JqWldwVGllalphQ3oxTFFBelhVanAxQkxjQUd3ank5eXMwYzRISnNuU2VZdHM3WTZiMUFkYjNlTFA3d3gtWERGVU53cktvSk1qVTc1RTNqN2VIVzhDVzlGU1FR?oc=5",
+   "medios": [
+    "El Independiente",
+    "Estrella Digital",
+    "El Confidencial",
+    "Telecinco"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Aemet avisa de un temporal que traerá lluvias, viento, oleaje fuerte y nieve a partir de 1.000 metros este fin de semana.",
+   "hora": "22:00",
+   "media_id": "18085276343725965",
+   "enlace": "https://www.instagram.com/p/DhGq-HymDP8/",
+   "threads_id": "18118652450617084"
+  },
+  {
+   "slot": "2026-12-18#023",
+   "fecha": "2026-12-18T22:01:40.916374+00:00",
+   "seccion": "salud",
+   "titular": "Sanidad investiga una web que da recetas para adelgazar sin criterio médico",
+   "noticia_id": "6b35efe3e6239dbb",
+   "url_fuente": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNU3htQnN4UmFzcVFZdUc2Q3JGcWFUOTd1bkEyRDd2b0trN0ZkZGxyYmlzZjlMZ3VOOV9lUnpsaFNDemlGa2E5eVlZaU0xRmFPdTRsak5CQ1dpTnNBSG9qSW9jNlhWU0ZuYlpSNmc0bGpfcHFXblRFeHAtcWhMMjc4bHJRYng0cmY5RVdhZFZ1T2Fmc3RNSmJKX1I4Z1ItVnRSQzc3c19RVHFWX1MzS3poNFRsaTdSRS1WdlpKZnRCWEpySGdVbWY4MWpqSzZsQlhOaWJPQ2tFcGdaNm5sU0NFdmh2clpCMktUZEpaNEpVS0gyaV9faHB30gGLAkFVX3lxTE4tVWdRalhnSEsyU0N6cHcxQzFsQUJkT1ZMQmdvc3d6VnMtSVl5ZTNCcGhQRmZiaGY2TU1hMFp4TjhiUmtUblVmRHhMMmlaak1VQlNBYmdaWUJCczNEcGd1OFpoN0Y0bklRekZvUWNyVXNBQ04yczR1N3JJTWFuQ2NJSWFIRnFoX1c0REpmQmZ6TTZNamQybEllWGlsOGdqYXlRT1JrdEh1b2JZbEQ1dTFvVW0xb3hEUzJ5OFh3R2RneG5vcXZpMEpxVGVpTTh4YlpsWVhsMEphd3U5bldmMU1COUdpcDNEdHBfa1RUSzk1MjlLOS1hUk45TFlNVl9KMlVJUXR4aE5NcjdCSQ?oc=5",
+   "medios": [
+    "Cadena SER",
+    "El Constitucional",
+    "Diario en Positivo",
+    "Columna Digital"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Según los medios, una consulta online facilitaría recetas por 25 euros a pacientes para los que el fármaco no estaría indicado.",
+   "hora": "23:01",
+   "media_id": "18223799518360641",
+   "enlace": "https://www.instagram.com/p/DhGx_59HyZY/",
+   "threads_id": "18657415543021646"
+  },
+  {
+   "slot": "2026-12-19#000",
+   "fecha": "2026-12-18T23:01:40.787215+00:00",
+   "seccion": "politica",
+   "titular": "El Gobierno en funciones envía a PP y Vox 2.200 páginas para el traspaso",
+   "noticia_id": "2b1a8943f4a43329",
+   "url_fuente": "https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html",
+   "medios": [
+    "20minutos",
+    "RTVE",
+    "Infobae",
+    "El País",
+    "The Objective"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Son 28 documentos que, según Moncloa, responden a todas las peticiones del PP. Solo quedan fuera los informes del CNI.",
+   "hora": "00:01",
+   "media_id": "17884369953633337",
+   "enlace": "https://www.instagram.com/p/DhG43naljPo/",
+   "threads_id": "18202325851400767"
+  },
+  {
+   "slot": "2026-12-19#001",
+   "fecha": "2026-12-19T00:01:45.886238+00:00",
+   "seccion": "economia",
+   "titular": "El Ibex 35 cierra la semana sobre los 19.000 puntos en la última cuádruple hora bruja del año",
+   "noticia_id": "4b50b8862c698517",
+   "url_fuente": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mVnhCUzBROG8xVUJkX21FMXBoanlGa2JNRy10eGpvMGdWaWlyX2tQTjJWWE1zRG5wcnFNS1doaXNtZWtrRDhDZzhzLXE5SlZKTGdaWmpldGFDaHpTdGRxb3lZb3V1V1h4VVc0WmVHYmd2LTYxb25md1ZzaGzSAYIBQVVfeXFMTUNBNU43TTJpSTNDQnE5dWpMaG1XbWNFRmNQY0FIaWhZZXhObzliVkhLaWlnVVZ2RUNjMUQ5Qy1QQlR5Q01MV1FnUnlQbzZSMkZuNnVhUWR4a2N2MnFOMUdTeUZBM1F5WUdFMWtKNTNmVWxHWElyTHh5M0hzbHkxQUNqdw?oc=5",
+   "medios": [
+    "Eldía",
+    "Europa Press",
+    "Demócrata"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El selectivo pasó de ceder un 0,1% con 18.800 puntos a recuperar terreno durante una sesión marcada por el vencimiento trimestral.",
+   "hora": "01:01",
+   "media_id": "17927549610456252",
+   "enlace": "https://www.instagram.com/p/DhG_uxJiRAa/",
+   "threads_id": "17929146588449992"
+  },
+  {
+   "slot": "2026-12-19#002",
+   "fecha": "2026-12-19T01:01:46.939857+00:00",
+   "seccion": "finanzas",
+   "titular": "El ahorro sin riesgo roza el 4% de rentabilidad en depósitos y cuentas",
+   "noticia_id": "7e4325b3eaa9874d",
+   "url_fuente": "https://www.expansion.com/inversion/2026/12/18/depositos-cuentas-letras-suben-rendimiento.html",
+   "medios": [
+    "Expansión"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Tras la subida del BCE al 2,75%, los mejores depósitos pagan hasta el 3,92% TAE y dos cuentas remuneradas superan el 4%, según Expansión.",
+   "hora": "02:01",
+   "media_id": "18127364581943100",
+   "enlace": "https://www.instagram.com/p/DhHGmUmFH5Q/",
+   "threads_id": "18070649417716508"
+  },
+  {
+   "slot": "2026-12-19#003",
+   "fecha": "2026-12-19T02:02:35.402411+00:00",
+   "seccion": "actualidad",
+   "titular": "Las hijas de Zapatero entregan al juez facturas por algo más de un millón de euros",
+   "noticia_id": "6c14bb7c24399441",
+   "url_fuente": "https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html",
+   "medios": [
+    "20minutos",
+    "El Mundo",
+    "elDiario.es",
+    "Agencia EFE"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Su empresa facturó 1.081.740 euros a dos sociedades del caso Plus Ultra entre 2020 y 2026, según la documentación remitida a la Audiencia Nacional.",
+   "hora": "03:01",
+   "media_id": "18096777623295049",
+   "enlace": "https://www.instagram.com/p/DhHNkwuF1Or/",
+   "threads_id": "18107837123456625"
+  },
+  {
+   "slot": "2026-12-19#004",
+   "fecha": "2026-12-19T03:01:39.382444+00:00",
+   "seccion": "empleo",
+   "titular": "El puerto de Valencia irá a la huelga en enero por el convenio",
+   "noticia_id": "96838549a22776c2",
+   "url_fuente": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObWwzelRQQXRqcElWYkFmVFNkazV3dkp6SFdVYXpHNUlaMm5VclN2YlkzaHBKQU1EanFQTmc2b1FYRXFTVVZUUGI1ZkdBSzNfZTZYNkxFb2tqcDlIN1czRkNfbWp2c3hCUzlkaUgtQXBwQlBWVlJXTWcybTBKU1RPbg?oc=5",
+   "medios": [
+    "Actualidad Valencia",
+    "Levante-EMV",
+    "Interdiario"
+   ],
+   "formato": "carrusel",
+   "entradilla": "CCOO y UGT convocan el paro para más de 3.000 trabajadores del sector portuario, con el convenio colectivo bloqueado.",
+   "hora": "04:01",
+   "media_id": "18082279754453137",
+   "enlace": "https://www.instagram.com/p/DhHUTqIjmPr/",
+   "threads_id": "18184558381435920"
+  },
+  {
+   "slot": "2026-12-19#005",
+   "fecha": "2026-12-19T04:01:59.888554+00:00",
+   "seccion": "sociedad",
+   "titular": "Semillas tóxicas en patés y pollo: el origen es una pimienta de Brasil",
+   "noticia_id": "14a4b1539697e496",
+   "url_fuente": "https://www.lavanguardia.com/vida/20261218/11712169/origen-semillas-venenosas-descubiertas-pate-pollo-pimienta-brasil.html",
+   "medios": [
+    "La Vanguardia",
+    "Aesan"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La Aesan alerta por semillas de Abrus precatorius en un plato de pollo de Carrefour, tras la retirada de cuatro patés a la pimienta.",
+   "hora": "05:01",
+   "media_id": "18150091819607448",
+   "enlace": "https://www.instagram.com/p/DhHbOuFm8A3/",
+   "threads_id": "17970118323246922"
+  },
+  {
+   "slot": "2026-12-19#006",
+   "fecha": "2026-12-19T05:02:24.435814+00:00",
+   "seccion": "actualidad",
+   "titular": "Santander separa lo deportivo de lo personal tras el ingreso en prisión de Freire",
+   "noticia_id": "4d3287686af7c7a5",
+   "url_fuente": "https://www.eldiario.es/cantabria/alcaldesa-santander-oscar-freire-debe-separar-conseguido-terreno-deportivo-personal_1_13746917.html",
+   "medios": [
+    "elDiario.es",
+    "Portada"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Torrelavega retirará los honores al exciclista, en prisión provisional sin fianza por una presunta agresión machista.",
+   "hora": "06:01",
+   "media_id": "18001308312115070",
+   "enlace": "https://www.instagram.com/p/DhHiJ66jn7L/",
+   "threads_id": "17883625890634035"
+  },
+  {
+   "slot": "2026-12-19#007",
+   "fecha": "2026-12-19T06:01:37.710066+00:00",
+   "seccion": "tecnologia",
+   "titular": "GLS y Chollometro confirman brechas de datos en plena Navidad",
+   "noticia_id": "7f117d3e72abc770",
+   "url_fuente": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
+   "medios": [
+    "Xataka"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Ambas empresas están avisando a los afectados de accesos no autorizados que han expuesto nombres, correos y otros datos personales.",
+   "hora": "07:01",
+   "media_id": "17982762309159863",
+   "enlace": "https://www.instagram.com/p/DhHo7FNjtDj/",
+   "threads_id": "18198042610394939"
+  },
+  {
+   "slot": "2026-12-19#008",
+   "fecha": "2026-12-19T07:02:24.382116+00:00",
+   "seccion": "actualidad",
+   "titular": "Luigi Mangione, condenado a más de 35 años por matar al CEO de UnitedHealthcare",
+   "noticia_id": "4a7f5289925e28f4",
+   "url_fuente": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html",
+   "medios": [
+    "elDiario.es",
+    "El Mundo",
+    "El País",
+    "La Vanguardia"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Una jueza federal de Nueva York le impone 425 meses de cárcel. En febrero tendrá otro juicio, el estatal, por asesinato.",
+   "hora": "08:01",
+   "media_id": "18101408072444243",
+   "enlace": "https://www.instagram.com/p/DhHv4ITES8O/",
+   "threads_id": "17980446791942693"
+  },
+  {
+   "slot": "2026-12-19#009",
+   "fecha": "2026-12-19T08:02:17.514763+00:00",
+   "seccion": "actualidad",
+   "titular": "Muere un hombre de unos 70 años por el ataque de un mastín en O Corgo (Lugo)",
+   "noticia_id": "afe8b5c506b3f111",
+   "url_fuente": "https://www.eldiario.es/galicia/muere-septuagenario-hombre-resulta-herido-grave-ataque-perro-lugo_1_13747309.html",
+   "medios": [
+    "elDiario.es",
+    "20minutos.es",
+    "Europa Press"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Otro hombre, de unos 55 años, está herido grave. El 112 Galicia sitúa los hechos el viernes hacia las 12.45 horas.",
+   "hora": "09:01",
+   "media_id": "18194546563412761",
+   "enlace": "https://www.instagram.com/p/DhH2uWoFa5s/",
+   "threads_id": "18140107606674335"
+  },
+  {
+   "slot": "2026-12-19#010",
+   "fecha": "2026-12-19T09:01:44.748735+00:00",
+   "seccion": "internacional",
+   "titular": "EE UU prepara una posible operación militar en Cuba, según CNN",
+   "noticia_id": "5db4986b2ce70c94",
+   "url_fuente": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
+   "medios": [
+    "El Mundo",
+    "El País",
+    "CNN"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Cuatro fuentes citadas por la cadena dicen que el Pentágono planifica en reserva. Los objetivos y el calendario no están claros.",
+   "hora": "10:01",
+   "media_id": "18114359834252972",
+   "enlace": "https://www.instagram.com/p/DhH9iWcHCVK/",
+   "threads_id": "17906287086610623"
+  },
+  {
+   "slot": "2026-12-19#011",
+   "fecha": "2026-12-19T10:01:39.852871+00:00",
+   "seccion": "cultura",
+   "titular": "Muere Geneviève Bujold, la Ana Bolena de 'Ana de los mil días', a los 84 años",
+   "noticia_id": "1c9b02a18f47b1a8",
+   "url_fuente": "https://www.lavanguardia.com/cultura/cine/20261219/11712694/fallece-actriz-canadiense-genevieve-bujold-84-anos.html",
+   "medios": [
+    "El Mundo",
+    "El País"
+   ],
+   "formato": "carrusel",
+   "entradilla": "La actriz canadiense, nominada al Óscar y ganadora de un Globo de Oro, falleció en Los Ángeles, según informó su familia.",
+   "hora": "11:01",
+   "media_id": "18461111926124391",
+   "enlace": "https://www.instagram.com/p/DhIEY-vFRFo/",
+   "threads_id": "17917424757657538"
+  },
+  {
+   "slot": "2026-12-19#012",
+   "fecha": "2026-12-19T11:01:39.478268+00:00",
+   "seccion": "deportes",
+   "titular": "Mourinho cierra la puerta a Endrick: \"Ahora está más cerrada todavía\"",
+   "noticia_id": "43582d11455d8547",
+   "url_fuente": "https://elpais.com/deportes/futbol/2026-12-19/mourinho-sobre-endrick-si-la-puerta-estaba-cerrada-ahora-mas-todavia.html",
+   "medios": [
+    "EL PAÍS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El técnico del Real Madrid responde al delantero brasileño, que dijo que quiere marcharse del club en enero para tener más minutos.",
+   "hora": "12:01",
+   "media_id": "18181696591455982",
+   "enlace": "https://www.instagram.com/p/DhILPxsFdc2/",
+   "threads_id": "18040235147884983"
+  },
+  {
+   "slot": "2026-12-19#013",
+   "fecha": "2026-12-19T12:02:33.581359+00:00",
+   "seccion": "actualidad",
+   "titular": "Al menos 17 muertos, ocho de ellos niños, en un naufragio en Lampedusa",
+   "noticia_id": "edb29feb3740aec8",
+   "url_fuente": "https://www.eldiario.es/desalambre/17-muertos-incluidos-ocho-ninos-naufragio-lampedusa-temen-desaparecidos_1_13748318.html",
+   "medios": [
+    "elDiario.es"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Hay 32 supervivientes y, según medios italianos, podría haber otras cinco personas desaparecidas.",
+   "hora": "13:01",
+   "media_id": "17917019262575341",
+   "enlace": "https://www.instagram.com/p/DhISOeim8_s/",
+   "threads_id": "17943059754122552"
+  },
+  {
+   "slot": "2026-12-19#014",
+   "fecha": "2026-12-19T13:02:34.483990+00:00",
+   "seccion": "actualidad",
+   "titular": "El Gobierno prorrogará en un solo decreto los escudos antiquiebra y antiopa",
+   "noticia_id": "0501faa4f3e0a9a8",
+   "url_fuente": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+   "medios": [
+    "EL PAÍS"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El Consejo de Ministros lo aprobará el lunes, pero tendrá que convalidarlo el nuevo Congreso, con mayoría de PP y Vox.",
+   "hora": "14:01",
+   "media_id": "18055149770826972",
+   "enlace": "https://www.instagram.com/p/DhIZG9zoMtW/",
+   "threads_id": "18125939305956415"
+  },
+  {
+   "slot": "2026-12-19#015",
+   "fecha": "2026-12-19T14:01:50.559108+00:00",
+   "seccion": "actualidad",
+   "titular": "León XIV recibe a Juan Carlos I en audiencia privada en el Vaticano",
+   "noticia_id": "aa4b3af5d9e507a7",
+   "url_fuente": "https://elpais.com/espana/2026-12-19/el-papa-leon-xiv-recibe-en-audiencia-privada-a-juan-carlos-i.html",
+   "medios": [
+    "EL PAÍS",
+    "Infobae"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Es el primer encuentro del rey emérito con un papa desde que abdicó en 2014, según informa EL PAÍS.",
+   "hora": "15:01",
+   "media_id": "18071698382686040",
+   "enlace": "https://www.instagram.com/p/DhIf4OmFRLV/",
+   "threads_id": "18126872072602383"
+  },
+  {
+   "slot": "2026-12-19#016",
+   "fecha": "2026-12-19T15:02:02.899613+00:00",
+   "seccion": "politica",
+   "titular": "Illa ofrece colaborar con Feijóo si el Gobierno \"respeta y entiende\" a Catalunya",
+   "noticia_id": "a7b32bec75f909e6",
+   "url_fuente": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html",
+   "medios": [
+    "La Vanguardia",
+    "Europa Press",
+    "Demócrata",
+    "20minutos"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El president advierte de que defenderá el autogobierno \"con firmeza\" si no se cumple esa condición, según dijo en el consejo nacional del PSC.",
+   "hora": "16:01",
+   "media_id": "18122804287806275",
+   "enlace": "https://www.instagram.com/p/DhImxYVmzli/",
+   "threads_id": "18135269866873339"
+  },
+  {
+   "slot": "2026-12-19#017",
+   "fecha": "2026-12-19T16:01:52.745729+00:00",
+   "seccion": "economia",
+   "titular": "Antolin mejora la oferta a sus bonistas y cierra su reestructuración",
+   "noticia_id": "74d2b18acdd7c778",
+   "url_fuente": "https://cincodias.elpais.com/companias/2026-12-19/antolin-mejora-la-oferta-a-sus-bonistas-y-cierra-la-reestructuracion-de-su-deuda.html",
+   "medios": [
+    "Cinco Días"
+   ],
+   "formato": "carrusel",
+   "entradilla": "El plan afecta a 1.300 millones de deuda, amplía el vencimiento hasta 2031 y recorta la deuda hasta un máximo de 140 millones.",
+   "hora": "17:01",
+   "media_id": "18145063015539413",
+   "enlace": "https://www.instagram.com/p/DhItmpqGVCD/",
+   "threads_id": "18111923731970950"
+  },
+  {
+   "slot": "2026-12-19#018",
+   "fecha": "2026-12-19T17:01:47.963064+00:00",
+   "seccion": "actualidad",
+   "titular": "Los vecinos del edificio incendiado de Campanar reciben simbólicamente las llaves",
+   "noticia_id": "ec5baa12dd135e7a",
+   "url_fuente": "https://www.lavanguardia.com/local/valencia/20261219/11712860/familias-afectadas-incendio-campanar-recuperan-casa-3-anos.html",
+   "medios": [
+    "El Mundo",
+    "Mapfre (acto informado por los medios)"
+   ],
+   "formato": "carrusel",
+   "entradilla": "Casi tres años después del fuego de 2024, que causó 10 muertes, los residentes esperan volver a casa a principios del próximo año.",
+   "hora": "18:01",
+   "media_id": "18025777376729170",
+   "enlace": "https://www.instagram.com/p/DhI0elWEacZ/",
+   "threads_id": "18081980345587855"
+  }
+ ],
+ "pausa_hasta": "2026-10-23T00:09:11.167752+00:00",
+ "fallidas": [
+  {
+   "id": "05a6c985060ba030",
+   "error": "An unknown error occurred (código 1, subcódigo 99)",
+   "fecha": "2026-12-14T04:15:39.297606+00:00"
+  },
+  {
+   "id": "73c3fdfcf2e28a5b",
+   "error": "An unknown error has occurred. (código 1, subcódigo None)",
+   "fecha": "2026-12-14T05:14:02.371162+00:00"
+  },
+  {
+   "id": "7454cf398c2493df",
+   "error": "An unknown error has occurred. (código 1, subcódigo None)",
+   "fecha": "2026-12-14T06:10:25.078636+00:00"
+  }
+ ]
+}
